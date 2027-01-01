@@ -1,0 +1,32 @@
+{
+  "id": "plant_paper_association",
+  "category": "organization",
+  "appear_at": "p2",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "植物紙協会",
+        "en": "Plant Paper Association"
+      },
+      "summary": {
+        "ja": "植物紙の製造と取引を扱い、後にプランタン商会が各地で契約を結ぶ。",
+        "en": "The association handles plant paper production and trade. The Plantin Company later signs agreements with other districts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "benno",
+      "from": "p2",
+      "role": {
+        "ja": "設立に関与",
+        "en": "Helped establish the association"
+      }
+    }
+  ],
+  "relations": []
+}

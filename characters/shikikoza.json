@@ -1,0 +1,33 @@
+{
+  "id": "shikikoza",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "シキコーザ",
+        "en": "Shikikoza"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "トロンベ討伐でマインの護衛を命じられた騎士。任務中にマインを傷つけ、処罰される。",
+        "en": "A knight ordered to guard Myne during the trombe hunt. He harms her on duty and is punished."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/137/",
+            "en": "https://ncode.syosetu.com/n4830bu/137/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "hostile", "target": "myne", "from": "p2"}
+  ]
+}

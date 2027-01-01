@@ -1,0 +1,25 @@
+{
+  "id": "alexandria_knights",
+  "category": "organization",
+  "appear_at": "p5_2",
+  "color": "#047857",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "アレキサンドリア騎士団",
+        "en": "Alexandria Knight's Order"
+      },
+      "summary": {
+        "ja": "旧領の騎士らが引き続き新領地の防衛を担う。",
+        "en": "Knights from the former duchy continue defending the reorganized territory."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "strahl", "from": "p5_2", "role": {"ja": "団長", "en": "Commander"}}
+  ],
+  "relations": []
+}

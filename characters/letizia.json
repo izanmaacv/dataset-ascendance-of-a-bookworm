@@ -25,6 +25,13 @@
           }
         }
       ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "領主候補生の身分を保ち、アレキサンドリアの神殿で過ごす。",
+        "en": "She retains her rank as an archduke candidate and stays at the Alexandria temple."
+      }
     }
   ],
   "relations": [

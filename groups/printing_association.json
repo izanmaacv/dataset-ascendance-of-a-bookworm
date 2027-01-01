@@ -1,0 +1,32 @@
+{
+  "id": "printing_association",
+  "category": "organization",
+  "appear_at": "p2",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "印刷協会",
+        "en": "Printing Association"
+      },
+      "summary": {
+        "ja": "印刷業の立ち上げに向け、ベンノが設立を進める。",
+        "en": "Benno works to establish the association as the printing trade gets underway."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {
+      "id": "benno",
+      "from": "p2",
+      "role": {
+        "ja": "設立に関与",
+        "en": "Helped establish the association"
+      }
+    }
+  ],
+  "relations": []
+}

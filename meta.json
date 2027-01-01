@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "id": "ascendance-of-a-bookworm",
   "title": {
     "ja": "本好きの下剋上 〜司書になるためには手段を選んでいられません〜",
@@ -7,6 +7,7 @@
   },
   "default_lang": "ja",
   "supported_langs": ["ja", "en"],
+  "category_labels": { "nation": { "ja": "領地", "en": "Territory" } },
   "timeline_mode": "discrete",
   "timeline": [
     { "id": "p1", "order": 1, "label": { "ja": "第一部 兵士の娘", "en": "Part 1: Daughter of a Soldier" } },

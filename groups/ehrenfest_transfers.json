@@ -1,0 +1,51 @@
+{
+  "id": "ehrenfest_transfers",
+  "category": "faction",
+  "appear_at": "p5_2",
+  "color": "#0f766e",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェストからの移住者",
+        "en": "Transplants from Ehrenfest"
+      },
+      "summary": {
+        "ja": "ローゼマインの就任に伴い、エーレンフェストから移った貴族、職人、商人ら。",
+        "en": "Nobles, artisans, and merchants who came from Ehrenfest with Rozemyne's accession."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "alexandria", "from": "p5_2"}
+  ],
+  "members": [
+    {"id": "angelica", "from": "p5_2"},
+    {"id": "benno", "from": "p5_2"},
+    {"id": "clarissa", "from": "p5_2"},
+    {"id": "cornelius", "from": "p5_2"},
+    {"id": "dimo", "from": "p5_2"},
+    {"id": "effa", "from": "p5_2"},
+    {"id": "ella", "from": "p5_2"},
+    {"id": "fran", "from": "p5_2"},
+    {"id": "gretia", "from": "p5_2"},
+    {"id": "gunther", "from": "p5_2"},
+    {"id": "hartmut", "from": "p5_2"},
+    {"id": "hugo", "from": "p5_2"},
+    {"id": "johann", "from": "p5_2"},
+    {"id": "kamil", "from": "p5_2"},
+    {"id": "laurenz", "from": "p5_2"},
+    {"id": "leonore", "from": "p5_2"},
+    {"id": "lieseletta", "from": "p5_2"},
+    {"id": "lutz", "from": "p5_2"},
+    {"id": "mark", "from": "p5_2"},
+    {"id": "mathias", "from": "p5_2"},
+    {"id": "myne", "from": "p5_2"},
+    {"id": "roderick", "from": "p5_2"},
+    {"id": "rosina", "from": "p5_2"},
+    {"id": "tuuli", "from": "p5_2"},
+    {"id": "zack", "from": "p5_2"}
+  ],
+  "relations": []
+}

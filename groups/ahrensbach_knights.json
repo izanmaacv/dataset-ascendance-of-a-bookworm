@@ -1,0 +1,25 @@
+{
+  "id": "ahrensbach_knights",
+  "category": "organization",
+  "appear_at": "p5",
+  "color": "#9d174d",
+  "states": [
+    {
+      "from": "p5",
+      "status": "active",
+      "name": {
+        "ja": "アーレンスバッハ騎士団",
+        "en": "Ahrensbach Knight's Order"
+      },
+      "summary": {
+        "ja": "アーレンスバッハ領内の防衛を担う騎士団。",
+        "en": "The order of knights defending Ahrensbach."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "strahl", "from": "p5", "to": "p5", "role": {"ja": "団長", "en": "Commander"}}
+  ],
+  "relations": []
+}

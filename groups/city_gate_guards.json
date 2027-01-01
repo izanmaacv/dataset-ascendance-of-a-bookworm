@@ -1,0 +1,26 @@
+{
+  "id": "city_gate_guards",
+  "category": "organization",
+  "appear_at": "p1",
+  "color": "#64748b",
+  "states": [
+    {
+      "from": "p1",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェストの門番",
+        "en": "Ehrenfest gate guards"
+      },
+      "summary": {
+        "ja": "街の門を守り、出入りする人を確認する兵士。",
+        "en": "Soldiers who guard the gates and check people entering and leaving the city."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "gunther", "from": "p1", "to": "p5"},
+    {"id": "otto", "from": "p1", "to": "p2"}
+  ],
+  "relations": []
+}

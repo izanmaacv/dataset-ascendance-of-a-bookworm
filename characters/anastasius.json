@@ -28,6 +28,7 @@
     }
   ],
   "relations": [
-    {"type": "spouse", "target": "eglantine", "from": "p4"}
+    {"type": "spouse", "target": "eglantine", "from": "p4"},
+    {"type": "child_of", "target": "trauerqual", "from": "p4", "kind": "biological"}
   ]
 }

@@ -1,0 +1,44 @@
+{
+  "id": "rozemyne_retainers",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#4338ca",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "ローゼマインの側近",
+        "en": "Rozemyne's retainers"
+      },
+      "summary": {
+        "ja": "ローゼマインの護衛騎士、側仕え、文官。領地を移っても務めを続ける者がいる。",
+        "en": "Rozemyne's guard knights, attendants, and scholars. Some remain in her service after she moves."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "damuel", "from": "p3", "to": "p5", "primary": true},
+    {"id": "brigitte", "from": "p3", "to": "p3", "primary": true},
+    {"id": "angelica", "from": "p3", "primary": true},
+    {"id": "cornelius", "from": "p3", "primary": true},
+    {"id": "brunhilde", "from": "p4", "to": "p5", "primary": true},
+    {"id": "lieseletta", "from": "p4", "primary": true},
+    {"id": "hartmut", "from": "p4", "primary": true},
+    {"id": "leonore", "from": "p4", "primary": true},
+    {"id": "judithe", "from": "p4", "to": "p5", "primary": true},
+    {"id": "philine", "from": "p4", "to": "p5", "primary": true},
+    {"id": "traugott", "from": "p4", "to": "p4", "primary": true},
+    {"id": "roderick", "from": "p4", "primary": true},
+    {"id": "mathias", "from": "p5", "primary": true},
+    {"id": "laurenz", "from": "p5", "primary": true},
+    {"id": "gretia", "from": "p5", "primary": true},
+    {"id": "muriella", "from": "p5", "to": "p5", "primary": true},
+    {"id": "clarissa", "from": "p5", "primary": true},
+    {"id": "rihyarda", "from": "p3", "to": "p5", "primary": true},
+    {"id": "ottilie", "from": "p3", "to": "p5", "primary": true},
+    {"id": "rosina", "from": "p3", "primary": true}
+  ],
+  "relations": []
+}

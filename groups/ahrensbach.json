@@ -33,7 +33,13 @@
     {"id": "letizia", "from": "p4", "to": "p5", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
     {"id": "ferdinand", "from": "p4", "to": "p5", "role": {"ja": "滞在", "en": "Resident"}},
     {"id": "eckhart", "from": "p4", "to": "p5", "role": {"ja": "フェルディナンドの側近", "en": "Ferdinand's retainer"}},
-    {"id": "justus", "from": "p4", "to": "p5", "role": {"ja": "フェルディナンドの側近", "en": "Ferdinand's retainer"}}
+    {"id": "justus", "from": "p4", "to": "p5", "role": {"ja": "フェルディナンドの側近", "en": "Ferdinand's retainer"}},
+    {"id": "bindewald", "from": "p2", "to": "p5"},
+    {"id": "raimund", "from": "p4", "to": "p5"},
+    {"id": "strahl", "from": "p5", "to": "p5"},
+    {"id": "sergius", "from": "p4", "to": "p5"},
+    {"id": "fairseele", "from": "p5", "to": "p5"},
+    {"id": "alstede", "from": "p5", "to": "p5"}
   ],
   "relations": []
 }

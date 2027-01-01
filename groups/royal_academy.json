@@ -1,0 +1,55 @@
+{
+  "id": "royal_academy",
+  "category": "organization",
+  "appear_at": "p4",
+  "color": "#0e7490",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "貴族院",
+        "en": "Royal Academy"
+      },
+      "summary": {
+        "ja": "各領地の貴族の子供が集まり、魔術や専門課程を学ぶ。",
+        "en": "The school where nobles from the duchies study magic and train in their chosen specialties."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "hirschur", "from": "p4", "role": {"ja": "教師", "en": "Professor"}},
+    {"id": "raufen", "from": "p4", "role": {"ja": "教師", "en": "Professor"}},
+    {"id": "myne", "from": "p4", "to": "p5", "primary": false},
+    {"id": "wilfried", "from": "p4", "to": "p5"},
+    {"id": "charlotte", "from": "p4", "to": "p5"},
+    {"id": "hannelore", "from": "p4", "to": "p5"},
+    {"id": "lestilaut", "from": "p4", "to": "p5"},
+    {"id": "eglantine", "from": "p4", "to": "p4"},
+    {"id": "ortwin", "from": "p4", "to": "p5"},
+    {"id": "adolphine", "from": "p4", "to": "p4"},
+    {"id": "detlinde", "from": "p4", "to": "p4"},
+    {"id": "raimund", "from": "p4", "to": "p5"},
+    {"id": "lestilaut", "from": "p5_2", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "eglantine", "from": "p5", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "adolphine", "from": "p5", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "detlinde", "from": "p5", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "brunhilde", "from": "p5", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "hartmut", "from": "p5", "role": {"ja": "卒業生", "en": "Former student"}},
+    {"id": "roderick", "from": "p4"},
+    {"id": "leonore", "from": "p4"},
+    {"id": "judithe", "from": "p4"},
+    {"id": "philine", "from": "p4"},
+    {"id": "traugott", "from": "p4"},
+    {"id": "brunhilde", "from": "p4", "to": "p4"},
+    {"id": "lieseletta", "from": "p4"},
+    {"id": "hartmut", "from": "p4", "to": "p4", "primary": false},
+    {"id": "mathias", "from": "p5"},
+    {"id": "laurenz", "from": "p5"},
+    {"id": "gretia", "from": "p5"},
+    {"id": "muriella", "from": "p5"},
+    {"id": "myne", "from": "p5_2", "role": {"ja": "在学経験", "en": "Attended the Academy"}}
+  ],
+  "relations": []
+}

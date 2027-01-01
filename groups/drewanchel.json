@@ -1,0 +1,27 @@
+{
+  "id": "drewanchel",
+  "category": "nation",
+  "appear_at": "p4",
+  "color": "#047857",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "ドレヴァンヒェル",
+        "en": "Drewanchel"
+      },
+      "summary": {
+        "ja": "貴族院でエーレンフェストと交流する大領地。",
+        "en": "A greater duchy that interacts with Ehrenfest at the Royal Academy."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "ortwin", "from": "p4"},
+    {"id": "adolphine", "from": "p4", "to": "p4"},
+    {"id": "adolphine", "from": "p5_2"}
+  ],
+  "relations": []
+}
