@@ -43,6 +43,8 @@
   ],
   "relations": [
     {"type": "serves", "target": "myne", "from": "p4"},
-    {"type": "succeeds", "target": "ferdinand", "from": "p4"}
+    {"type": "succeeds", "target": "ferdinand", "from": "p4"},
+    {"type": "spouse", "target": "clarissa", "from": "p5"},
+    {"type": "child_of", "target": "ottilie", "from": "p5", "kind": "biological"}
   ]
 }

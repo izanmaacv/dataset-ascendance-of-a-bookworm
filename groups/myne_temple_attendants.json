@@ -1,0 +1,29 @@
+{
+  "id": "myne_temple_attendants",
+  "category": "other",
+  "appear_at": "p2",
+  "color": "#1d4ed8",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "マインの神殿の側仕え",
+        "en": "Myne's temple household"
+      },
+      "summary": {
+        "ja": "神殿でマインの身の回りや実務を支える側仕え。",
+        "en": "The attendants responsible for Myne's temple household and day-to-day work."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "fran", "from": "p2", "to": "p5"},
+    {"id": "gil", "from": "p2", "to": "p5"},
+    {"id": "delia", "from": "p2", "to": "p2"},
+    {"id": "wilma", "from": "p2", "to": "p5"},
+    {"id": "rosina", "from": "p2", "to": "p2"}
+  ],
+  "relations": []
+}

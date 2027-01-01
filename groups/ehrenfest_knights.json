@@ -1,0 +1,30 @@
+{
+  "id": "ehrenfest_knights",
+  "category": "organization",
+  "appear_at": "p2",
+  "color": "#475569",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェスト騎士団",
+        "en": "Ehrenfest Knight's Order"
+      },
+      "summary": {
+        "ja": "領地の防衛や魔獣の討伐に当たる。",
+        "en": "The order responsible for the duchy's defense and for hunting feybeasts."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "karstedt", "from": "p2"},
+    {"id": "damuel", "from": "p2"},
+    {"id": "eckhart", "from": "p2", "to": "p3"},
+    {"id": "shikikoza", "from": "p2", "to": "p2"},
+    {"id": "brigitte", "from": "p3", "to": "p3"},
+    {"id": "bonifatius", "from": "p3", "role": {"ja": "元騎士団長", "en": "Former commander"}}
+  ],
+  "relations": []
+}

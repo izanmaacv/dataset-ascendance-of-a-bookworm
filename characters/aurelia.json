@@ -1,0 +1,33 @@
+{
+  "id": "aurelia",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "アウレーリア",
+        "en": "Aurelia"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハ出身の貴族。ランプレヒトに嫁ぐ。",
+        "en": "A noblewoman from Ahrensbach who marries Lamprecht and settles in Ehrenfest."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/365/",
+            "en": "https://ncode.syosetu.com/n4830bu/365/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "lamprecht", "from": "p4"}
+  ]
+}

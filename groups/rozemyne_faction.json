@@ -1,0 +1,33 @@
+{
+  "id": "rozemyne_faction",
+  "category": "faction",
+  "appear_at": "p5",
+  "color": "#1d4ed8",
+  "states": [
+    {
+      "from": "p5",
+      "status": "active",
+      "name": {
+        "ja": "ローゼマイン派",
+        "en": "Rozemyne's supporters"
+      },
+      "summary": {
+        "ja": "名捧げなどを通じてローゼマインを支持する貴族。側近全体とは区別する。",
+        "en": "Nobles personally aligned with Rozemyne, including name-sworn retainers. This is not the entire retinue."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "ehrenfest", "from": "p5", "to": "p5"}
+  ],
+  "members": [
+    {"id": "myne", "from": "p5", "to": "p5"},
+    {"id": "roderick", "from": "p5", "to": "p5"},
+    {"id": "mathias", "from": "p5", "to": "p5"},
+    {"id": "laurenz", "from": "p5", "to": "p5"},
+    {"id": "gretia", "from": "p5", "to": "p5"},
+    {"id": "hartmut", "from": "p5", "to": "p5"},
+    {"id": "clarissa", "from": "p5", "to": "p5"}
+  ],
+  "relations": []
+}

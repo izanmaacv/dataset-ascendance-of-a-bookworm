@@ -1,0 +1,31 @@
+{
+  "id": "zack",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ザック",
+        "en": "Zack"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "設計が得意な鍛冶職人。印刷機を改良するための相談に加わる。",
+        "en": "A smith with a talent for design who helps improve the printing press."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/218/",
+            "en": "https://ncode.syosetu.com/n4830bu/218/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

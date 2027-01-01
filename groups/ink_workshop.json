@@ -1,0 +1,26 @@
+{
+  "id": "ink_workshop",
+  "category": "organization",
+  "appear_at": "p2",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "インク工房",
+        "en": "Ink workshop"
+      },
+      "summary": {
+        "ja": "ハイディとヨゼフが色インクを開発する工房。",
+        "en": "The workshop where Heidi and Josef develop colored inks."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "heidi", "from": "p2", "primary": true},
+    {"id": "josef", "from": "p2", "primary": true}
+  ],
+  "relations": []
+}

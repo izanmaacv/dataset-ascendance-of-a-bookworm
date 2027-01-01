@@ -1,0 +1,33 @@
+{
+  "id": "raimund",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ライムント",
+        "en": "Raimund"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハの文官見習い。ヒルシュールの下で魔術具を研究する。",
+        "en": "An Ahrensbach apprentice scholar who studies magic tools under Hirschur."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/391/",
+            "en": "https://ncode.syosetu.com/n4830bu/391/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "disciple_of", "target": "hirschur", "from": "p4"}
+  ]
+}

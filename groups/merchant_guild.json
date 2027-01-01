@@ -1,0 +1,28 @@
+{
+  "id": "merchant_guild",
+  "category": "organization",
+  "appear_at": "p1",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p1",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェストの商業ギルド",
+        "en": "Ehrenfest Merchants' Guild"
+      },
+      "summary": {
+        "ja": "グスタフが率い、商人の登録を扱う。",
+        "en": "The guild headed by Gustav that handles merchant registration."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "gustav", "from": "p1", "role": {"ja": "ギルド長", "en": "Guildmaster"}},
+    {"id": "myne", "from": "p1", "to": "p2", "role": {"ja": "仮登録", "en": "Provisionally registered"}},
+    {"id": "lutz", "from": "p1", "role": {"ja": "登録商人", "en": "Registered merchant"}, "primary": true},
+    {"id": "benno", "from": "p1", "role": {"ja": "登録商人", "en": "Registered merchant"}, "primary": true}
+  ],
+  "relations": []
+}

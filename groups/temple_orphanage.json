@@ -1,0 +1,29 @@
+{
+  "id": "temple_orphanage",
+  "category": "other",
+  "appear_at": "p2",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェスト神殿の孤児院",
+        "en": "Ehrenfest temple orphanage"
+      },
+      "summary": {
+        "ja": "神殿の孤児が暮らす。マインが生活環境の改善に取り組む。",
+        "en": "Home to the temple's orphans. Myne works to improve their living conditions."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "myne", "from": "p2", "to": "p5", "primary": true},
+    {"id": "wilma", "from": "p2", "primary": true},
+    {"id": "delia", "from": "p2", "primary": true},
+    {"id": "dirk", "from": "p2"},
+    {"id": "konrad", "from": "p4"}
+  ],
+  "relations": []
+}

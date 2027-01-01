@@ -1,0 +1,44 @@
+{
+  "id": "ehrenfest_dormitory",
+  "category": "other",
+  "appear_at": "p4",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "エーレンフェスト寮",
+        "en": "Ehrenfest dormitory"
+      },
+      "summary": {
+        "ja": "貴族院に滞在するエーレンフェストの生徒たちの寮。",
+        "en": "The dormitory of Ehrenfest's students at the Royal Academy."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "royal_academy", "from": "p4"}
+  ],
+  "members": [
+    {"id": "hirschur", "from": "p4", "role": {"ja": "寮監", "en": "Dormitory supervisor"}},
+    {"id": "myne", "from": "p4", "to": "p5"},
+    {"id": "wilfried", "from": "p4"},
+    {"id": "charlotte", "from": "p4"},
+    {"id": "roderick", "from": "p4", "to": "p5"},
+    {"id": "leonore", "from": "p4", "to": "p5"},
+    {"id": "judithe", "from": "p4"},
+    {"id": "philine", "from": "p4"},
+    {"id": "traugott", "from": "p4"},
+    {"id": "brunhilde", "from": "p4", "to": "p4"},
+    {"id": "lieseletta", "from": "p4", "to": "p5"},
+    {"id": "hartmut", "from": "p4", "to": "p4"},
+    {"id": "mathias", "from": "p5", "to": "p5"},
+    {"id": "laurenz", "from": "p5", "to": "p5"},
+    {"id": "gretia", "from": "p5", "to": "p5"},
+    {"id": "muriella", "from": "p5"}
+  ],
+  "relations": [
+    {"type": "subject_of", "target": "ehrenfest", "from": "p4"}
+  ]
+}

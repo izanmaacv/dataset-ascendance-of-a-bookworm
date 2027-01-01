@@ -50,13 +50,15 @@
     {
       "from": "p5_2",
       "summary": {
-        "ja": "トゥーリと婚約し、アレキサンドリアへ移る。",
-        "en": "He gets engaged to Tuuli and moves to Alexandria."
+        "ja": "アレキサンドリアへ移り、プランタン商会で働き続ける。",
+        "en": "He moves to Alexandria and continues working for the Plantin Company."
       }
     }
   ],
   "relations": [
     {"type": "serves", "target": "benno", "from": "p2", "to": "p5", "label": {"ja": "商人見習い", "en": "Merchant apprentice"}},
-    {"type": "serves", "target": "benno", "from": "p5_2", "label": {"ja": "商人", "en": "Merchant"}}
+    {"type": "serves", "target": "benno", "from": "p5_2", "label": {"ja": "商人", "en": "Merchant"}},
+    {"type": "child_of", "target": "karla", "from": "p1", "kind": "biological"},
+    {"type": "child_of", "target": "deid", "from": "p2", "kind": "biological"}
   ]
 }

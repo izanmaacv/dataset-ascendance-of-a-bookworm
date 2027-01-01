@@ -1,0 +1,33 @@
+{
+  "id": "dimo",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ディモ",
+        "en": "Dimo"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "インゴの弟子。印刷機の製作に携わり、師匠に代わって移住を希望する。",
+        "en": "Ingo's apprentice. He builds printing presses and offers to move in his master's place."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/577/",
+            "en": "https://ncode.syosetu.com/n4830bu/577/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "disciple_of", "target": "ingo", "from": "p5"}
+  ]
+}

@@ -20,7 +20,8 @@
   "belongs_to": [],
   "members": [
     {"id": "lestilaut", "from": "p4", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
-    {"id": "hannelore", "from": "p4", "role": {"ja": "領主候補生", "en": "Archduke candidate"}}
+    {"id": "hannelore", "from": "p4", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "raufen", "from": "p4", "role": {"ja": "出身", "en": "Origin"}}
   ],
   "relations": []
 }

@@ -1,0 +1,40 @@
+{
+  "id": "fairseele",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "フェアゼーレ",
+        "en": "Fairseele"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "レティーツィアに仕える側仕え。",
+        "en": "An attendant in Letizia's service."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/611/",
+            "en": "https://ncode.syosetu.com/n4830bu/611/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "アレキサンドリアで側仕えの選定を任される。",
+        "en": "She helps select attendants in Alexandria."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "letizia", "from": "p5"}
+  ]
+}

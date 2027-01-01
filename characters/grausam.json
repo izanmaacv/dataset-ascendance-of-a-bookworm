@@ -1,0 +1,33 @@
+{
+  "id": "grausam",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "グラオザム",
+        "en": "Grausam"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ゲルラッハを拠点にゲオルギーネの計画に加担する貴族。",
+        "en": "A noble based in Gerlach who helps Georgine carry out her plans."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/615/",
+            "en": "https://ncode.syosetu.com/n4830bu/615/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "georgine", "from": "p5"}
+  ]
+}

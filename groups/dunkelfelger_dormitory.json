@@ -1,0 +1,30 @@
+{
+  "id": "dunkelfelger_dormitory",
+  "category": "other",
+  "appear_at": "p4",
+  "color": "#a16207",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "ダンケルフェルガー寮",
+        "en": "Dunkelfelger dormitory"
+      },
+      "summary": {
+        "ja": "ダンケルフェルガーの生徒たちが貴族院で暮らす寮。",
+        "en": "The Royal Academy dormitory of Dunkelfelger's students."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "royal_academy", "from": "p4"}
+  ],
+  "members": [
+    {"id": "hannelore", "from": "p4"},
+    {"id": "lestilaut", "from": "p4", "to": "p5"}
+  ],
+  "relations": [
+    {"type": "subject_of", "target": "dunkelfelger", "from": "p4"}
+  ]
+}

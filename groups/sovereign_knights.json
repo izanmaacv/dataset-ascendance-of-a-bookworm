@@ -1,0 +1,25 @@
+{
+  "id": "sovereign_knights",
+  "category": "organization",
+  "appear_at": "p5",
+  "color": "#475569",
+  "states": [
+    {
+      "from": "p5",
+      "status": "active",
+      "name": {
+        "ja": "中央騎士団",
+        "en": "Sovereign Knight's Order"
+      },
+      "summary": {
+        "ja": "中央に所属する騎士団。",
+        "en": "The order of knights serving the Sovereignty."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "raublut", "from": "p5", "to": "p5", "role": {"ja": "団長", "en": "Commander"}}
+  ],
+  "relations": []
+}

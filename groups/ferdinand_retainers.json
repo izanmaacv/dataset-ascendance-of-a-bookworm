@@ -1,0 +1,27 @@
+{
+  "id": "ferdinand_retainers",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#4338ca",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "フェルディナンドの側近",
+        "en": "Ferdinand's retainers"
+      },
+      "summary": {
+        "ja": "フェルディナンドに仕え、護衛や実務を担う者たち。",
+        "en": "The attendants and guards in Ferdinand's personal service."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "eckhart", "from": "p3", "primary": true},
+    {"id": "justus", "from": "p3", "primary": true},
+    {"id": "sergius", "from": "p4", "primary": true}
+  ],
+  "relations": []
+}

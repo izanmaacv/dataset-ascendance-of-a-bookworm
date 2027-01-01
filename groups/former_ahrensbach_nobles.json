@@ -1,0 +1,30 @@
+{
+  "id": "former_ahrensbach_nobles",
+  "category": "faction",
+  "appear_at": "p5_2",
+  "color": "#047857",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "旧アーレンスバッハ貴族",
+        "en": "Former Ahrensbach nobles"
+      },
+      "summary": {
+        "ja": "旧領地から引き続き新領地を支える貴族。",
+        "en": "Nobles of the former duchy who continue to serve under its new administration."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "alexandria", "from": "p5_2"}
+  ],
+  "members": [
+    {"id": "letizia", "from": "p5_2"},
+    {"id": "sergius", "from": "p5_2"},
+    {"id": "strahl", "from": "p5_2"},
+    {"id": "fairseele", "from": "p5_2"}
+  ],
+  "relations": []
+}

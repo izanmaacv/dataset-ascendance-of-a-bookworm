@@ -1,0 +1,28 @@
+{
+  "id": "plantin_company",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "プランタン商会",
+        "en": "Plantin Company"
+      },
+      "summary": {
+        "ja": "ベンノが紙と印刷を扱うために立ち上げた商会。",
+        "en": "The company founded by Benno to handle paper and printing."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "benno", "from": "p3"},
+    {"id": "mark", "from": "p3"},
+    {"id": "lutz", "from": "p3"},
+    {"id": "kamil", "from": "p5_2", "primary": true}
+  ],
+  "relations": []
+}

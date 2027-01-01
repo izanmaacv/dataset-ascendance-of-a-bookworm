@@ -29,11 +29,9 @@
     {"id": "benno", "from": "p1", "to": "p2", "role": {"ja": "店主", "en": "Head of the company"}},
     {"id": "mark", "from": "p1", "to": "p2", "role": {"ja": "商人", "en": "Merchant"}},
     {"id": "lutz", "from": "p2", "to": "p2", "role": {"ja": "見習い", "en": "Apprentice"}},
-    {"id": "corinna", "from": "p1", "to": "p2", "role": {"ja": "服飾工房長", "en": "Clothing workshop head"}},
-    {"id": "corinna", "from": "p3", "role": {"ja": "経営者・服飾工房長", "en": "Co-owner and clothing workshop head"}},
     {"id": "otto", "from": "p3", "role": {"ja": "経営者", "en": "Co-manager"}},
-    {"id": "tuuli", "from": "p3", "to": "p4", "role": {"ja": "針子見習い", "en": "Apprentice seamstress"}},
-    {"id": "tuuli", "from": "p5", "role": {"ja": "針子", "en": "Seamstress"}}
+    {"id": "corinna", "from": "p1"},
+    {"id": "tuuli", "from": "p3", "role": {"ja": "針子", "en": "Seamstress"}}
   ],
   "relations": []
 }

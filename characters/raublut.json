@@ -1,0 +1,31 @@
+{
+  "id": "raublut",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ラオブルート",
+        "en": "Raublut"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "中央騎士団の団長。",
+        "en": "The commander of the Sovereign Knight's Order."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/461/",
+            "en": "https://ncode.syosetu.com/n4830bu/461/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}
