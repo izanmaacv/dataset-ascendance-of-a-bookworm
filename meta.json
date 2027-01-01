@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "id": "ascendance-of-a-bookworm",
+  "title": {
+    "ja": "本好きの下剋上 〜司書になるためには手段を選んでいられません〜",
+    "en": "Ascendance of a Bookworm"
+  },
+  "default_lang": "ja",
+  "supported_langs": ["ja", "en"],
+  "timeline_mode": "discrete",
+  "timeline": [
+    { "id": "p1", "order": 1, "label": { "ja": "第一部 兵士の娘", "en": "Part 1: Daughter of a Soldier" } },
+    { "id": "p2", "order": 2, "label": { "ja": "第二部 神殿の巫女見習い", "en": "Part 2: Apprentice Shrine Maiden" } },
+    { "id": "p3", "order": 3, "label": { "ja": "第三部 領主の養女", "en": "Part 3: Adopted Daughter of an Archduke" } },
+    { "id": "p4", "order": 4, "label": { "ja": "第四部 貴族院の自称図書委員", "en": "Part 4: Founder of the Royal Academy's So-Called Library Committee" } },
+    { "id": "p5", "order": 5, "label": { "ja": "第五部 女神の化身 I〜X", "en": "Part 5: Avatar of a Goddess, Vol. 1–10" } },
+    { "id": "p5_2", "order": 6, "label": { "ja": "第五部 女神の化身 XI〜XII", "en": "Part 5: Avatar of a Goddess, Vol. 11–12" } }
+  ],
+  "layout": {
+    "network": {
+      "arrangement": "boxes",
+      "direction_by": "nation",
+      "lineage": ["child_of", "succeeds", "disciple_of"]
+    }
+  }
+}

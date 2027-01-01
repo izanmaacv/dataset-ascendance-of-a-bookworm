@@ -1,0 +1,39 @@
+{
+  "id": "gilberta_company",
+  "category": "organization",
+  "appear_at": "p1",
+  "color": "#a21caf",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ギルベルタ商会",
+        "en": "Gilberta Company"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "エーレンフェストの下町に店を構え、服飾や髪飾りを扱う商会。",
+        "en": "A merchant company in Ehrenfest's lower city that deals in clothing and hair ornaments."
+      }
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "紙と印刷事業が独立した後、コリンナとオットーが服飾部門を引き継ぐ。",
+        "en": "Corinna and Otto take over the clothing business after the paper and printing operations split off."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "benno", "from": "p1", "to": "p2", "role": {"ja": "店主", "en": "Head of the company"}},
+    {"id": "mark", "from": "p1", "to": "p2", "role": {"ja": "商人", "en": "Merchant"}},
+    {"id": "lutz", "from": "p2", "to": "p2", "role": {"ja": "見習い", "en": "Apprentice"}},
+    {"id": "corinna", "from": "p1", "to": "p2", "role": {"ja": "服飾工房長", "en": "Clothing workshop head"}},
+    {"id": "corinna", "from": "p3", "role": {"ja": "経営者・服飾工房長", "en": "Co-owner and clothing workshop head"}},
+    {"id": "otto", "from": "p3", "role": {"ja": "経営者", "en": "Co-manager"}},
+    {"id": "tuuli", "from": "p3", "to": "p4", "role": {"ja": "針子見習い", "en": "Apprentice seamstress"}},
+    {"id": "tuuli", "from": "p5", "role": {"ja": "針子", "en": "Seamstress"}}
+  ],
+  "relations": []
+}

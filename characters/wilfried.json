@@ -1,0 +1,48 @@
+{
+  "id": "wilfried",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ヴィルフリート",
+        "en": "Wilfried"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ジルヴェスターとフロレンツィアの長男。ローゼマインを迎え、領主候補生として学ぶ。",
+        "en": "Sylvester and Florencia's eldest son. He trains as an archduke candidate alongside his new adoptive sister."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Wilfried",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Wilfried"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p4",
+      "summary": {
+        "ja": "貴族院に進み、ローゼマインとの婚約が発表される。",
+        "en": "He attends the Royal Academy and his engagement to Rozemyne is announced."
+      }
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "ローゼマインとの婚約が解消される。",
+        "en": "His engagement to Rozemyne is called off."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "sylvester", "from": "p3", "kind": "biological"},
+    {"type": "child_of", "target": "florencia", "from": "p3", "kind": "biological"}
+  ]
+}

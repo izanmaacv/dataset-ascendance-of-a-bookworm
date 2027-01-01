@@ -1,0 +1,35 @@
+{
+  "id": "karstedt",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "カルステッド",
+        "en": "Karstedt"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの騎士団長。フェルディナンドとともにマインの保護に動く。",
+        "en": "Ehrenfest's knight commander, who works with Ferdinand to protect Myne."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Karstedt",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Karstedt"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "elvira", "from": "p2"},
+    {"type": "serves", "target": "sylvester", "from": "p2"},
+    {"type": "child_of", "target": "bonifatius", "from": "p3", "kind": "biological"}
+  ]
+}

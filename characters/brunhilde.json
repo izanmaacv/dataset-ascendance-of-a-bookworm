@@ -1,0 +1,40 @@
+{
+  "id": "brunhilde",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ブリュンヒルデ",
+        "en": "Brunhilde"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ローゼマインの側仕え見習い。お茶会での社交や流行に通じている。",
+        "en": "An apprentice attendant to Rozemyne who knows the etiquette and fashions of noble tea parties."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Brunhilde",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Brunhilde"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "派閥間の橋渡しを図り、ジルヴェスターの第二夫人となるため婚約する。",
+        "en": "Hoping to bridge rival noble factions, she becomes engaged to Sylvester as his future second wife."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p4", "to": "p4"}
+  ]
+}

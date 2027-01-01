@@ -1,0 +1,48 @@
+{
+  "id": "hartmut",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ハルトムート",
+        "en": "Hartmut"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ローゼマインの洗礼式で祝福を目にし、彼女に仕えたいと考える上級貴族。",
+        "en": "An archnoble who is so moved by Rozemyne's blessing at her baptism that he resolves to serve her."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hartmut",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hartmut"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p4",
+      "summary": {
+        "ja": "ローゼマインに文官として仕え、フェルディナンドから神官長を引き継ぐ。",
+        "en": "A scholar in Rozemyne's service who takes over from Ferdinand as High Priest."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ローゼマインに従い、アレキサンドリアへ移る。",
+        "en": "He follows Rozemyne to Alexandria."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p4"},
+    {"type": "succeeds", "target": "ferdinand", "from": "p4"}
+  ]
+}

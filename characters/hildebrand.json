@@ -1,0 +1,41 @@
+{
+  "id": "hildebrand",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ヒルデブラント",
+        "en": "Hildebrand"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ユルゲンシュミットの第三王子。入学前から王族として貴族院に滞在する。",
+        "en": "Yurgenschmidt's third prince. He stays at the Royal Academy in a royal capacity before he is old enough to enroll."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hildebrand",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hildebrand"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "新たな領地ブルーメフェルトの領主候補生となる。",
+        "en": "He becomes an archduke candidate of the new duchy of Blumenfeld."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "anastasius", "from": "p4", "kind": "half"},
+    {"type": "sibling", "target": "sigiswald", "from": "p4", "kind": "half"}
+  ]
+}

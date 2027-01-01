@@ -1,0 +1,33 @@
+{
+  "id": "gil",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ギル",
+        "en": "Gil"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "マインの側仕えとなった灰色神官見習い。やがて工房の仕事を任される。",
+        "en": "An apprentice gray priest assigned to Myne. He earns her trust and takes on work at her workshop."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gil",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gil"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p2"}
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "id": "damuel",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ダームエル",
+        "en": "Damuel"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの下級騎士。トロンベ討伐でマインを護衛する。",
+        "en": "A layknight of Ehrenfest assigned to guard Myne during the trombe extermination."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Damuel",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Damuel"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "エーレンフェストに残り、ボニファティウスの護衛騎士となる。",
+        "en": "He stays in Ehrenfest and becomes one of Bonifatius's guard knights."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p2", "to": "p5"},
+    {"type": "serves", "target": "bonifatius", "from": "p5_2"},
+    {"type": "loves", "target": "brigitte", "from": "p3", "to": "p3"}
+  ]
+}

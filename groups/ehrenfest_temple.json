@@ -1,0 +1,35 @@
+{
+  "id": "ehrenfest_temple",
+  "category": "organization",
+  "appear_at": "p1",
+  "color": "#0e7490",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "エーレンフェスト神殿",
+        "en": "Ehrenfest Temple"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "儀式を行い、領内の孤児院を預かるエーレンフェストの神殿。",
+        "en": "Ehrenfest's temple conducts religious ceremonies and houses an orphanage."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "ferdinand", "from": "p1", "to": "p3", "role": {"ja": "神官長", "en": "High Priest"}},
+    {"id": "bezewanst", "from": "p1", "to": "p1", "role": {"ja": "神殿長", "en": "High Bishop"}},
+    {"id": "myne", "from": "p2", "to": "p2", "role": {"ja": "青色巫女見習い", "en": "Apprentice blue shrine maiden"}},
+    {"id": "myne", "from": "p3", "to": "p5", "role": {"ja": "神殿長", "en": "High Bishop"}},
+    {"id": "fran", "from": "p2", "to": "p5", "role": {"ja": "側仕え", "en": "Attendant"}},
+    {"id": "gil", "from": "p2", "to": "p5", "role": {"ja": "側仕え", "en": "Attendant"}},
+    {"id": "delia", "from": "p2", "role": {"ja": "孤児院", "en": "Orphanage"}},
+    {"id": "wilma", "from": "p2", "to": "p5", "role": {"ja": "孤児院の世話役", "en": "Orphanage caretaker"}},
+    {"id": "rosina", "from": "p2", "to": "p2", "role": {"ja": "側仕え・楽師", "en": "Attendant and musician"}},
+    {"id": "hartmut", "from": "p4", "to": "p5", "role": {"ja": "神官長", "en": "High Priest"}},
+    {"id": "melchior", "from": "p5_2", "role": {"ja": "神殿長", "en": "High Bishop"}}
+  ],
+  "relations": []
+}

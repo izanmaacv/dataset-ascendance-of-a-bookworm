@@ -1,0 +1,33 @@
+{
+  "id": "brigitte",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ブリギッテ",
+        "en": "Brigitte"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "イルクナー出身の中級騎士。洗礼を終えたローゼマインの護衛につく。",
+        "en": "A medknight from Illgner assigned to guard Rozemyne after her baptism."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Brigitte",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Brigitte"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p3", "to": "p3"}
+  ]
+}

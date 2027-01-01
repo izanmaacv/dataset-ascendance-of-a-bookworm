@@ -1,0 +1,35 @@
+{
+  "id": "eckhart",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "エックハルト",
+        "en": "Eckhart"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "カルステッドとエルヴィーラの息子で、フェルディナンドに忠実な騎士。",
+        "en": "A son of Karstedt and Elvira and a knight loyal to Ferdinand."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Eckhart",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Eckhart"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "karstedt", "from": "p2", "kind": "biological"},
+    {"type": "child_of", "target": "elvira", "from": "p2", "kind": "biological"},
+    {"type": "serves", "target": "ferdinand", "from": "p2"}
+  ]
+}

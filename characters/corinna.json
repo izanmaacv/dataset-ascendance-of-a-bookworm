@@ -1,0 +1,40 @@
+{
+  "id": "corinna",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "コリンナ",
+        "en": "Corinna"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ベンノの妹でオットーの妻。仕立ての腕を買われている。",
+        "en": "Benno's sister and Otto's wife, known for her skill as a seamstress."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Corinna",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Corinna"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "服飾工房を率い、オットーとともにギルベルタ商会を経営する。",
+        "en": "She runs the clothing workshop and manages the Gilberta Company with Otto."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "benno", "from": "p1", "kind": "blood"}
+  ]
+}

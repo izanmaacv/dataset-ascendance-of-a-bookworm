@@ -1,0 +1,31 @@
+{
+  "id": "gustav",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "グスタフ",
+        "en": "Gustav"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの商業ギルド長。孫のフリーダをかわいがっている。",
+        "en": "The guildmaster of Ehrenfest's Merchant's Guild, who dotes on his granddaughter Freida."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gustav",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gustav"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

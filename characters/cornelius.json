@@ -1,0 +1,35 @@
+{
+  "id": "cornelius",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "コルネリウス",
+        "en": "Cornelius"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "カルステッド家の息子。ローゼマインの護衛騎士となる。",
+        "en": "A son of Karstedt who takes up duty as Rozemyne's guard knight."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Cornelius",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Cornelius"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "karstedt", "from": "p3", "kind": "biological"},
+    {"type": "child_of", "target": "elvira", "from": "p3", "kind": "biological"},
+    {"type": "serves", "target": "myne", "from": "p3"}
+  ]
+}

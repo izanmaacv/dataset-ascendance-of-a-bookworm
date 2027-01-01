@@ -1,0 +1,41 @@
+{
+  "id": "benno",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ベンノ",
+        "en": "Benno"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ギルベルタ商会を率いる商人。マインとルッツの植物紙に商機を見いだす。",
+        "en": "The merchant running the Gilberta Company. He sees a market for Myne and Lutz's plant paper."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Benno",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Benno"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "紙と印刷事業を独立させ、プランタン商会を立ち上げる。",
+        "en": "He establishes the Plantin Company as a separate business for paper and printing."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "hostile", "target": "gustav", "from": "p1", "to": "p1", "label": {"ja": "商売上の対立", "en": "Business rivalry"}},
+    {"type": "ally", "target": "gustav", "from": "p2", "label": {"ja": "料理店の共同事業", "en": "Restaurant venture"}}
+  ]
+}

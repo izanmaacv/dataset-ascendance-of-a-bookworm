@@ -1,0 +1,93 @@
+{
+  "id": "myne",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "マイン",
+        "en": "Myne"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "本のない暮らしに戸惑い、ルッツと植物紙を作り始める。",
+        "en": "A soldier's daughter who misses books and starts making plant paper with Lutz."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Myne",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Myne"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p2",
+      "summary": {
+        "ja": "青色巫女見習いとなり、フェルディナンドに学びながら神殿の孤児院と工房を立て直す。",
+        "en": "An apprentice blue shrine maiden who studies under Ferdinand and improves the temple orphanage and workshop."
+      }
+    },
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ローゼマイン",
+        "en": "Rozemyne"
+      },
+      "aliases": {
+        "ja": [
+          "マイン"
+        ],
+        "en": [
+          "Myne"
+        ]
+      },
+      "summary": {
+        "ja": "貴族として洗礼を受け、領主の養女となって神殿長に就任する。貴族の務めを学びながら本作りを続ける。",
+        "en": "Baptized as a noble and adopted into the archducal family, she becomes High Bishop and keeps making books."
+      }
+    },
+    {
+      "from": "p4",
+      "summary": {
+        "ja": "貴族院に進み、ハンネローレらと交流する。ヴィルフリートとの婚約が発表される。",
+        "en": "She enters the Royal Academy, befriends Hannelore, and becomes engaged to Wilfried."
+      }
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "ヴィルフリートとの婚約が解消される。ダンケルフェルガーの協力を得てフェルディナンドを救う。",
+        "en": "Her engagement to Wilfried is called off. With Dunkelfelger's help, she rescues Ferdinand."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "エーレンフェストを離れ、初代アウブ・アレキサンドリアとなる。フェルディナンドと婚約する。",
+        "en": "She leaves Ehrenfest, becomes the first Aub Alexandria, and formally becomes engaged to Ferdinand."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "gunther", "from": "p1", "kind": "biological"},
+    {"type": "child_of", "target": "effa", "from": "p1", "kind": "biological"},
+    {"type": "child_of", "target": "karstedt", "from": "p3", "kind": "foster", "label": {"ja": "洗礼上の父", "en": "Baptismal father"}, "reveal_at": "p3"},
+    {"type": "child_of", "target": "elvira", "from": "p3", "kind": "foster", "label": {"ja": "洗礼上の母", "en": "Baptismal mother"}, "reveal_at": "p3"},
+    {"type": "child_of", "target": "sylvester", "from": "p3", "kind": "adoptive", "reveal_at": "p3"},
+    {"type": "child_of", "target": "florencia", "from": "p3", "kind": "adoptive", "reveal_at": "p3"},
+    {"type": "disciple_of", "target": "ferdinand", "from": "p2", "reveal_at": "p2"},
+    {"type": "friend", "target": "lutz", "from": "p1"},
+    {"type": "ally", "target": "benno", "from": "p1"},
+    {"type": "hostile", "target": "bezewanst", "from": "p1", "to": "p2"},
+    {"type": "engaged", "target": "wilfried", "from": "p4", "to": "p4"},
+    {"type": "engaged", "target": "ferdinand", "from": "p5_2", "reveal_at": "p5_2"},
+    {"type": "friend", "target": "hannelore", "from": "p4"},
+    {"type": "ally", "target": "eglantine", "from": "p5_2"}
+  ]
+}

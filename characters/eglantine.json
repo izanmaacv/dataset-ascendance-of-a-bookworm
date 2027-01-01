@@ -1,0 +1,38 @@
+{
+  "id": "eglantine",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "エグランティーヌ",
+        "en": "Eglantine"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "クラッセンブルクの領主候補生。貴族院の卒業式でアナスタージウスのエスコートを受ける。",
+        "en": "A Klassenberg archduke candidate who is escorted by Anastasius at her Royal Academy graduation."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Eglantine",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Eglantine"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "アナスタージウスの妻。争いの後、新たなツェントとなる。",
+        "en": "Anastasius's wife, who takes the throne as the new Zent after the conflict."
+      }
+    }
+  ],
+  "relations": []
+}

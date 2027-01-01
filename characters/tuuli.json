@@ -1,0 +1,58 @@
+{
+  "id": "tuuli",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "トゥーリ",
+        "en": "Tuuli"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "マインの姉。妹の世話をしながら針仕事の腕を磨く。",
+        "en": "Myne's older sister, who looks after her and learns to sew."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Tuuli",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Tuuli"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "髪飾りを手がける針子。コリンナの工房で見習いとなる。",
+        "en": "A seamstress who makes hair ornaments and takes up an apprenticeship at Corinna's workshop."
+      }
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "コリンナのもとで針子として働く。成人式を迎え、ルッツと婚約する。",
+        "en": "She works as a seamstress under Corinna, comes of age, and gets engaged to Lutz."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ルッツと婚約し、家族とともにアレキサンドリアに移る。",
+        "en": "She gets engaged to Lutz and moves to Alexandria with her family."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "gunther", "from": "p1", "kind": "biological"},
+    {"type": "child_of", "target": "effa", "from": "p1", "kind": "biological"},
+    {"type": "engaged", "target": "lutz", "from": "p5"},
+    {"type": "serves", "target": "corinna", "from": "p3", "to": "p4", "label": {"ja": "針子見習い", "en": "Apprentice seamstress"}},
+    {"type": "serves", "target": "corinna", "from": "p5", "label": {"ja": "針子（ダプラ）", "en": "Seamstress (Leherl)"}}
+  ]
+}

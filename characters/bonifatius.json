@@ -1,0 +1,31 @@
+{
+  "id": "bonifatius",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ボニファティウス",
+        "en": "Bonifatius"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "領主一族の一人で、元騎士団長。騎士たちに厳しい鍛錬を課す。",
+        "en": "A member of the archducal family and a former knight commander. His training is notoriously demanding."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Bonifatius",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Bonifatius"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

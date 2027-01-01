@@ -1,0 +1,62 @@
+{
+  "id": "lutz",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ルッツ",
+        "en": "Lutz"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "マインの近所に住む少年。商人を目指し、植物紙の試作を手伝う。",
+        "en": "Myne's neighbor. He wants to become a merchant and helps her make the first plant paper."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lutz",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lutz"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p2",
+      "summary": {
+        "ja": "ギルベルタ商会の見習いとなり、マインの工房で本作りを支える。",
+        "en": "He apprentices with the Gilberta Company and supports the bookmaking work at Myne's workshop."
+      }
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "ベンノに従い、紙と印刷を扱うプランタン商会に移る。",
+        "en": "He follows Benno to the Plantin Company to work in paper and printing."
+      }
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "プランタン商会で働きながら、トゥーリと婚約する。",
+        "en": "He works for the Plantin Company and gets engaged to Tuuli."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "トゥーリと婚約し、アレキサンドリアへ移る。",
+        "en": "He gets engaged to Tuuli and moves to Alexandria."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "benno", "from": "p2", "to": "p5", "label": {"ja": "商人見習い", "en": "Merchant apprentice"}},
+    {"type": "serves", "target": "benno", "from": "p5_2", "label": {"ja": "商人", "en": "Merchant"}}
+  ]
+}

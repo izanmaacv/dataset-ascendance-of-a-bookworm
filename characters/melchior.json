@@ -1,0 +1,49 @@
+{
+  "id": "melchior",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "メルヒオール",
+        "en": "Melchior"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ジルヴェスターとフロレンツィアの息子。ヴィルフリートとシャルロッテの弟。",
+        "en": "A son of Sylvester and Florencia and the younger brother of Wilfried and Charlotte."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Melchior",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Melchior"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "ローゼマインから神殿の務めを学び、祈念式に同行する。",
+        "en": "He learns temple duties from Rozemyne and accompanies her on Spring Prayer."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ローゼマインから神殿の務めを学び、神殿長を引き継ぐ。",
+        "en": "He learns the temple duties from Rozemyne and succeeds her as High Bishop."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "sylvester", "from": "p3", "kind": "biological"},
+    {"type": "child_of", "target": "florencia", "from": "p3", "kind": "biological"},
+    {"type": "succeeds", "target": "myne", "from": "p5_2"}
+  ]
+}

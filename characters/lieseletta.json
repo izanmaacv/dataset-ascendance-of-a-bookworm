@@ -1,0 +1,34 @@
+{
+  "id": "lieseletta",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "リーゼレータ",
+        "en": "Lieseleta"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アンゲリカの妹。貴族院でローゼマインの側仕えとなり、裁縫の腕を生かす。",
+        "en": "Angelica's younger sister. She joins Rozemyne's household at the Royal Academy and is skilled at sewing."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lieseleta",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lieseleta"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p4"},
+    {"type": "sibling", "target": "angelica", "from": "p4", "kind": "blood"}
+  ]
+}

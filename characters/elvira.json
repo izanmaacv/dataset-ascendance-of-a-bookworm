@@ -1,0 +1,40 @@
+{
+  "id": "elvira",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "エルヴィーラ",
+        "en": "Elvira"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "騎士団長カルステッドの第一夫人。",
+        "en": "The first wife of Knight Commander Karstedt."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Elvira",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Elvira"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "ローゼマインの洗礼式で母親役を務める。フロレンツィア派の貴族女性をまとめる。",
+        "en": "She acts as Rozemyne's mother at the baptism and organizes noblewomen in Florencia's faction."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "ally", "target": "florencia", "from": "p3", "label": {"ja": "フロレンツィア派", "en": "Florencia faction"}}
+  ]
+}

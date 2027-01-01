@@ -1,0 +1,40 @@
+{
+  "id": "mark",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "マルク",
+        "en": "Mark"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ベンノの右腕。商会で働く心構えをルッツに教える。",
+        "en": "Benno's right-hand man, who teaches Lutz what is expected of a merchant."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Mark",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Mark"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "プランタン商会に移っても、ベンノを支え続ける。",
+        "en": "He continues working alongside Benno after moving to the Plantin Company."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "benno", "from": "p1", "label": {"ja": "右腕", "en": "Right-hand man"}}
+  ]
+}

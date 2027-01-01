@@ -1,0 +1,35 @@
+{
+  "id": "sylvester",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ジルヴェスター",
+        "en": "Sylvester"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "青色神官としてマインの前に現れる。神殿での騒動で領主だと明かす。",
+        "en": "He meets Myne disguised as a blue priest and reveals that he is Ehrenfest's archduke during the temple crisis."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sylvester",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sylvester"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "veronica", "from": "p2", "kind": "biological"},
+    {"type": "spouse", "target": "florencia", "from": "p3"},
+    {"type": "engaged", "target": "brunhilde", "from": "p5"}
+  ]
+}
