@@ -2,12 +2,12 @@
 
 日本語 | [English](README.en.md)
 
-[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用の人物相関データです。原作ライトノベル『本好きの下剋上 〜司書になるためには手段を選んでいられません〜』（Ascendance of a Bookworm）の第一部〜第五部を対象とし、人物95人、グループ46件、人物間の関係118件、グループ間の関係7件を収録しています。時間軸は全6時点で、それぞれの範囲を読み終えた時点の状態を表示します。
+[相関図ビューアー](https://github.com/izanmaacv/relationship-visualizer) 用の人物相関データです。原作ライトノベル『本好きの下剋上 〜司書になるためには手段を選んでいられません〜』（Ascendance of a Bookworm）の第一部〜第五部を対象とし、人物95人、グループ46件、人物間の関係118件、グループ間の関係7件を収録しています。時間軸は全6時点で、それぞれの範囲を読み終えた時点の状態を表示します。
 
 ## 見る・使う
 
 1. このリポジトリの [`dist/dataset.json`](dist/dataset.json) を手元に保存します。
-2. [relationship-visualizer](https://relationship-visualizer.izanma-acv.workers.dev/) を開きます。
+2. [相関図ビューアー](https://relationship-visualizer.izanma-acv.workers.dev/) を開きます。
 3. 左上の作品名 → 「手元の dataset.json を開く」の順に選び、保存したファイルを開きます。
 
 ## バージョン
