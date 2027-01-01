@@ -1,0 +1,25 @@
+{
+  "id": "wilfried_retainers",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#4338ca",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "ヴィルフリートの側近",
+        "en": "Wilfried's retainers"
+      },
+      "summary": {
+        "ja": "ヴィルフリートの護衛や日常の補佐を担当する側近。",
+        "en": "The retainers who guard and assist Wilfried."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "lamprecht", "from": "p3"}
+  ],
+  "relations": []
+}

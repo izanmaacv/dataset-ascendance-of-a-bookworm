@@ -1,0 +1,28 @@
+{
+  "id": "lanzenave",
+  "category": "nation",
+  "appear_at": "p5",
+  "color": "#475569",
+  "states": [
+    {
+      "from": "p5",
+      "status": "active",
+      "name": {
+        "ja": "ランツェナーヴェ",
+        "en": "Lanzenave"
+      },
+      "summary": {
+        "ja": "国境門を通じてアーレンスバッハと交易してきた国。",
+        "en": "A country that has traded with Ahrensbach through the country gate."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "leonzio", "from": "p5", "to": "p5"},
+    {"id": "gervasio", "from": "p5", "to": "p5"}
+  ],
+  "relations": [
+    {"type": "hostile", "target": "ehrenfest", "from": "p5", "to": "p5"}
+  ]
+}

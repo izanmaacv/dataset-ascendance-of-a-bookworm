@@ -35,6 +35,6 @@
     }
   ],
   "relations": [
-    {"type": "serves", "target": "myne", "from": "p4", "to": "p4"}
+    {"type": "serves", "target": "myne", "from": "p4", "to": "p5"}
   ]
 }

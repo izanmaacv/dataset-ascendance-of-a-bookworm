@@ -25,6 +25,13 @@
           }
         }
       ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "家族とアレキサンドリアに移り、プランタン商会で見習いになる。",
+        "en": "He moves to Alexandria with his family and becomes a Plantin Company apprentice."
+      }
     }
   ],
   "relations": [

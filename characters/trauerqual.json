@@ -1,0 +1,32 @@
+{
+  "id": "trauerqual",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "トラオクヴァール",
+        "en": "Trauerqual"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "政変後にユルゲンシュミットを治めるツェント。",
+        "en": "The Zent who rules Yurgenschmidt after the civil war."
+      },
+      "external_links": [
+        {
+          "label": {"ja": "原作ウェブ版（ネタバレあり）", "en": "Original web novel (spoilers)"},
+          "url": {"ja": "https://ncode.syosetu.com/n4830bu/497/", "en": "https://ncode.syosetu.com/n4830bu/497/"}
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ツェントを退き、新領地ブルーメフェルトの領主となる。",
+        "en": "He steps down as Zent and becomes Aub Blumenfeld."
+      }
+    }
+  ],
+  "relations": []
+}

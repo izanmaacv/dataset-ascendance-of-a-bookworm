@@ -32,14 +32,25 @@
     {"id": "mark", "from": "p5_2", "role": {"ja": "商人", "en": "Merchant"}},
     {"id": "johann", "from": "p5_2", "role": {"ja": "鍛冶職人", "en": "Smith"}},
     {"id": "fran", "from": "p5_2", "role": {"ja": "側仕え", "en": "Attendant"}},
-    {"id": "gil", "from": "p5_2", "role": {"ja": "側仕え", "en": "Attendant"}},
-    {"id": "wilma", "from": "p5_2", "role": {"ja": "孤児院の世話役", "en": "Orphanage caretaker"}},
     {"id": "rosina", "from": "p5_2", "role": {"ja": "楽師", "en": "Musician"}},
     {"id": "eckhart", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
     {"id": "cornelius", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
     {"id": "justus", "from": "p5_2", "role": {"ja": "側近", "en": "Retainer"}},
     {"id": "angelica", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
-    {"id": "lieseletta", "from": "p5_2", "role": {"ja": "筆頭側仕え", "en": "Head attendant"}}
+    {"id": "lieseletta", "from": "p5_2", "role": {"ja": "筆頭側仕え", "en": "Head attendant"}},
+    {"id": "zack", "from": "p5_2"},
+    {"id": "dimo", "from": "p5_2"},
+    {"id": "hugo", "from": "p5_2"},
+    {"id": "ella", "from": "p5_2"},
+    {"id": "leonore", "from": "p5_2"},
+    {"id": "clarissa", "from": "p5_2"},
+    {"id": "roderick", "from": "p5_2"},
+    {"id": "mathias", "from": "p5_2"},
+    {"id": "laurenz", "from": "p5_2"},
+    {"id": "gretia", "from": "p5_2"},
+    {"id": "sergius", "from": "p5_2"},
+    {"id": "strahl", "from": "p5_2"},
+    {"id": "fairseele", "from": "p5_2"}
   ],
   "relations": []
 }

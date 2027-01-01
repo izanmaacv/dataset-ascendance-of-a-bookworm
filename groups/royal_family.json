@@ -1,0 +1,31 @@
+{
+  "id": "royal_family",
+  "category": "house",
+  "appear_at": "p4",
+  "color": "#a16207",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "ユルゲンシュミット王族",
+        "en": "Yurgenschmidt royal family"
+      },
+      "summary": {
+        "ja": "政変後のツェントとその家族。",
+        "en": "The reigning Zent and his family after the civil war."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "trauerqual", "from": "p4", "to": "p5"},
+    {"id": "anastasius", "from": "p4", "to": "p5"},
+    {"id": "sigiswald", "from": "p4", "to": "p5"},
+    {"id": "hildebrand", "from": "p4", "to": "p5"},
+    {"id": "eglantine", "from": "p5", "to": "p5"},
+    {"id": "adolphine", "from": "p5", "to": "p5"},
+    {"id": "eglantine", "from": "p5_2", "role": {"ja": "ツェント", "en": "Zent"}}
+  ],
+  "relations": []
+}

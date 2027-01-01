@@ -1,0 +1,29 @@
+{
+  "id": "florencia_faction",
+  "category": "faction",
+  "appear_at": "p3",
+  "color": "#0e7490",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "フロレンツィア派",
+        "en": "Florencia's faction"
+      },
+      "summary": {
+        "ja": "フロレンツィアを中心とし、エルヴィーラらが参加する貴族の派閥。",
+        "en": "A noble faction centered on Florencia, with Elvira among its members."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "ehrenfest", "from": "p3"}
+  ],
+  "members": [
+    {"id": "florencia", "from": "p3"},
+    {"id": "elvira", "from": "p3"},
+    {"id": "ottilie", "from": "p3"}
+  ],
+  "relations": []
+}

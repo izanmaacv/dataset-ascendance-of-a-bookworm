@@ -1,0 +1,33 @@
+{
+  "id": "ella",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "エラ",
+        "en": "Ella"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "神殿でマインの食事を作る料理人。",
+        "en": "A cook who prepares meals for Myne at the temple."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/94/",
+            "en": "https://ncode.syosetu.com/n4830bu/94/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "hugo", "from": "p5"}
+  ]
+}

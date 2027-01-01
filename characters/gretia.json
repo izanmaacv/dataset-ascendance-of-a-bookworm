@@ -1,0 +1,33 @@
+{
+  "id": "gretia",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "グレーティア",
+        "en": "Gretia"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "名を捧げてローゼマインに仕える側仕え。",
+        "en": "An attendant who gives her name to Rozemyne and enters her service."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/560/",
+            "en": "https://ncode.syosetu.com/n4830bu/560/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p5"}
+  ]
+}

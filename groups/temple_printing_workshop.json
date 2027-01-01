@@ -1,0 +1,28 @@
+{
+  "id": "temple_printing_workshop",
+  "category": "organization",
+  "appear_at": "p2",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p2",
+      "status": "active",
+      "name": {
+        "ja": "マイン工房",
+        "en": "Myne Workshop"
+      },
+      "summary": {
+        "ja": "植物紙づくりから本の製作へと仕事を広げる神殿の工房。",
+        "en": "The temple workshop that expands from making plant paper into producing books."
+      }
+    },
+    {"from": "p3", "name": {"ja": "ローゼマイン工房", "en": "Rozemyne Workshop"}}
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "myne", "from": "p2", "to": "p5"},
+    {"id": "lutz", "from": "p2", "to": "p5", "primary": false},
+    {"id": "gil", "from": "p2"}
+  ],
+  "relations": []
+}

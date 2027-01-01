@@ -1,0 +1,26 @@
+{
+  "id": "klassenberg",
+  "category": "nation",
+  "appear_at": "p4",
+  "color": "#8b5e34",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "クラッセンブルク",
+        "en": "Klassenberg"
+      },
+      "summary": {
+        "ja": "貴族院に領主候補生を送り出す大領地。",
+        "en": "A greater duchy that sends archduke candidates to the Royal Academy."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "eglantine", "from": "p4", "role": {"ja": "出身", "en": "Origin"}, "primary": false},
+    {"id": "hortensia", "from": "p5", "role": {"ja": "出身", "en": "Origin"}, "primary": false}
+  ],
+  "relations": []
+}

@@ -35,6 +35,6 @@
     }
   ],
   "relations": [
-    {"type": "sibling", "target": "anastasius", "from": "p4"}
+    {"type": "child_of", "target": "trauerqual", "from": "p4", "kind": "biological"}
   ]
 }

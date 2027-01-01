@@ -1,0 +1,31 @@
+{
+  "id": "deid",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ディード",
+        "en": "Deid"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ルッツの父。息子が商人の道を選ぶと、職人とは違う仕事ぶりを知る。",
+        "en": "Lutz's father. He learns how a merchant's work differs from a craftsman's when his son chooses that path."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/115/",
+            "en": "https://ncode.syosetu.com/n4830bu/115/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

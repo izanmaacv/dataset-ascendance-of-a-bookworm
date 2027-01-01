@@ -1,0 +1,31 @@
+{
+  "id": "hugo",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "フーゴ",
+        "en": "Hugo"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "マインの料理を学ぶ料理人。",
+        "en": "A cook who learns to make Myne's dishes."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/94/",
+            "en": "https://ncode.syosetu.com/n4830bu/94/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,30 @@
+{
+  "id": "leisegang_faction",
+  "category": "faction",
+  "appear_at": "p3",
+  "color": "#7c3aed",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "ライゼガング系貴族",
+        "en": "Leisegang nobles"
+      },
+      "summary": {
+        "ja": "ライゼガングに連なる貴族たち。領内での立場や意見は一様ではない。",
+        "en": "Nobles associated with Leisegang. They do not all share the same position or views."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "ehrenfest", "from": "p3"}
+  ],
+  "members": [
+    {"id": "giebe_leisegang", "from": "p4"},
+    {"id": "brunhilde", "from": "p5"},
+    {"id": "elvira", "from": "p3", "primary": true},
+    {"id": "leonore", "from": "p5", "to": "p5"}
+  ],
+  "relations": []
+}

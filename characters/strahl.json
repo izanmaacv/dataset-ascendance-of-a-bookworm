@@ -1,0 +1,38 @@
+{
+  "id": "strahl",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "シュトラール",
+        "en": "Strahl"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハの騎士団長。",
+        "en": "The commander of Ahrensbach's knights."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/615/",
+            "en": "https://ncode.syosetu.com/n4830bu/615/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "新領地アレキサンドリアの騎士団を引き続き率いる。",
+        "en": "He continues to lead the knights in the new duchy of Alexandria."
+      }
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,28 @@
+{
+  "id": "royal_academy_library",
+  "category": "other",
+  "appear_at": "p4",
+  "color": "#0e7490",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "貴族院図書館",
+        "en": "Royal Academy library"
+      },
+      "summary": {
+        "ja": "貴族院の資料を預かり、司書が利用者に対応する。",
+        "en": "The Academy's collections and the librarians who help its readers."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "royal_academy", "from": "p4"}
+  ],
+  "members": [
+    {"id": "solange", "from": "p4", "role": {"ja": "司書", "en": "Librarian"}},
+    {"id": "hortensia", "from": "p5", "to": "p5", "role": {"ja": "司書", "en": "Librarian"}}
+  ],
+  "relations": []
+}

@@ -25,6 +25,13 @@
           }
         }
       ]
+    },
+    {
+      "from": "p4",
+      "summary": {
+        "ja": "結婚し、ローゼマインの護衛を退く。",
+        "en": "She marries and leaves Rozemyne’s guard."
+      }
     }
   ],
   "relations": [

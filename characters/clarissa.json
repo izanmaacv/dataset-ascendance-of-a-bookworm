@@ -1,0 +1,41 @@
+{
+  "id": "clarissa",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "クラリッサ",
+        "en": "Clarissa"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダンケルフェルガー出身の文官。ハルトムートの婚約者で、ローゼマインに仕えるために来る。",
+        "en": "A scholar from Dunkelfelger and Hartmut's fiancée who comes to serve Rozemyne."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/535/",
+            "en": "https://ncode.syosetu.com/n4830bu/535/"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ローゼマインに従い、アレキサンドリアで働く。",
+        "en": "She follows Rozemyne and works in Alexandria."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "engaged", "target": "hartmut", "from": "p5", "to": "p5"},
+    {"type": "serves", "target": "myne", "from": "p5"}
+  ]
+}

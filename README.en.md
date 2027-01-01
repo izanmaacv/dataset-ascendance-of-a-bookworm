@@ -2,7 +2,7 @@
 
 [日本語](README.md) | English
 
-A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 47 people, 9 groups, and 83 person-to-person relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
+A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 95 people, 46 groups, 118 person-to-person relations, and 7 group-to-group relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
 
 ## View and use
 
@@ -14,8 +14,9 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 
 | Item | Value |
 |---|---|
-| Data format (`schema_version`) | `1.0` |
-| Bundled tool (`tools/dataset.mjs`) | `1.0.0` |
+| Data format (`schema_version`) | `1.1` |
+| Compatible app | `1.2.0` and later |
+| Bundled tool (`tools/dataset.mjs`) | `1.2.0` |
 | Check the version | `node tools/dataset.mjs version` |
 
 ## Rights and license
@@ -57,7 +58,8 @@ After editing the data, run `build` and commit the generated `dist/dataset.json`
 ## Sources
 
 - [TO Books](https://www.tobooks.jp/booklove/) and [J-Novel Club](https://j-novel.club/series/ascendance-of-a-bookworm): series and publication information
-- [Ascendance of a Bookworm Wiki (Fandom)](https://ascendance-of-a-bookworm.fandom.com/wiki/Ascendance_of_a_Bookworm): characters, events, and relationships. Individual character pages are listed in `external_links`.
+- [Original web novel by Miya Kazuki](https://ncode.syosetu.com/n4830bu/): a reference for character and affiliation details. The dataset uses the published light novels’ volume boundaries, not web chapter numbers, for spoilers.
+- [Ascendance of a Bookworm Wiki (Fandom)](https://ascendance-of-a-bookworm.fandom.com/wiki/Ascendance_of_a_Bookworm): supplementary reference. Character entries link to individual references in `external_links`.
 - [Wikipedia: Ascendance of a Bookworm](https://en.wikipedia.org/wiki/Ascendance_of_a_Bookworm): series overview
 
 External links may contain spoilers for all five parts.

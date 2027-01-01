@@ -1,0 +1,26 @@
+{
+  "id": "blumenfeld",
+  "category": "nation",
+  "appear_at": "p5_2",
+  "color": "#0f766e",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "ブルーメフェルト",
+        "en": "Blumenfeld"
+      },
+      "summary": {
+        "ja": "政変後に成立し、トラオクヴァールが治める領地。",
+        "en": "A new duchy established after the upheaval, ruled by Trauerqual."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "trauerqual", "from": "p5_2"},
+    {"id": "hildebrand", "from": "p5_2"}
+  ],
+  "relations": []
+}
