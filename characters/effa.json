@@ -1,0 +1,31 @@
+{
+  "id": "effa",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "エーファ",
+        "en": "Effa"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "染色工房で働く。身体の弱いマインを家で支える。",
+        "en": "A dye worker who cares for her often-ill daughter Myne at home."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Effa",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Effa"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

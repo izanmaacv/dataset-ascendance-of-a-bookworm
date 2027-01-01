@@ -1,0 +1,33 @@
+{
+  "id": "johann",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ヨハン",
+        "en": "Johann"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "細かな加工を得意とする鍛冶職人。マインの依頼で金属活字を作る。",
+        "en": "A smith skilled at fine work who makes metal type to Myne's specifications."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Johann",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Johann"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "ally", "target": "myne", "from": "p2", "label": {"ja": "金属活字の製作", "en": "Metal type production"}}
+  ]
+}

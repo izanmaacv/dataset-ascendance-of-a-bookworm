@@ -1,0 +1,31 @@
+{
+  "id": "hannelore",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ハンネローレ",
+        "en": "Hannelore"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダンケルフェルガーの領主候補生。読書を通じてローゼマインと親しくなる。",
+        "en": "A Dunkelfelger archduke candidate who befriends Rozemyne through their shared love of books."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hannelore",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Hannelore"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

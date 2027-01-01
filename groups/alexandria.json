@@ -1,0 +1,45 @@
+{
+  "id": "alexandria",
+  "category": "nation",
+  "appear_at": "p5_2",
+  "color": "#167647",
+  "states": [
+    {
+      "from": "p5_2",
+      "name": {
+        "ja": "アレキサンドリア",
+        "en": "Alexandria"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "アーレンスバッハに代わる大領地。ローゼマインが初代領主に就き、本作りを進める。",
+        "en": "The greater duchy that replaces Ahrensbach. Its first archduchess, Rozemyne, promotes bookmaking."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "myne", "from": "p5_2", "role": {"ja": "領主", "en": "Archduchess"}},
+    {"id": "ferdinand", "from": "p5_2", "role": {"ja": "領主の婚約者・神官長", "en": "Archduchess's fiancé and High Priest"}, "primary": true},
+    {"id": "letizia", "from": "p5_2", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "hartmut", "from": "p5_2", "role": {"ja": "文官", "en": "Scholar"}},
+    {"id": "gunther", "from": "p5_2"},
+    {"id": "effa", "from": "p5_2"},
+    {"id": "tuuli", "from": "p5_2", "role": {"ja": "針子", "en": "Seamstress"}},
+    {"id": "kamil", "from": "p5_2"},
+    {"id": "lutz", "from": "p5_2", "role": {"ja": "商人", "en": "Merchant"}},
+    {"id": "benno", "from": "p5_2", "role": {"ja": "商人", "en": "Merchant"}},
+    {"id": "mark", "from": "p5_2", "role": {"ja": "商人", "en": "Merchant"}},
+    {"id": "johann", "from": "p5_2", "role": {"ja": "鍛冶職人", "en": "Smith"}},
+    {"id": "fran", "from": "p5_2", "role": {"ja": "側仕え", "en": "Attendant"}},
+    {"id": "gil", "from": "p5_2", "role": {"ja": "側仕え", "en": "Attendant"}},
+    {"id": "wilma", "from": "p5_2", "role": {"ja": "孤児院の世話役", "en": "Orphanage caretaker"}},
+    {"id": "rosina", "from": "p5_2", "role": {"ja": "楽師", "en": "Musician"}},
+    {"id": "eckhart", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
+    {"id": "cornelius", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
+    {"id": "justus", "from": "p5_2", "role": {"ja": "側近", "en": "Retainer"}},
+    {"id": "angelica", "from": "p5_2", "role": {"ja": "護衛騎士", "en": "Guard knight"}},
+    {"id": "lieseletta", "from": "p5_2", "role": {"ja": "筆頭側仕え", "en": "Head attendant"}}
+  ],
+  "relations": []
+}

@@ -1,0 +1,40 @@
+{
+  "id": "detlinde",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ディートリンデ",
+        "en": "Detlinde"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ゲオルギーネの娘で、アーレンスバッハの領主候補生。フェルディナンドと婚約する。",
+        "en": "Georgine's daughter and an Ahrensbach archduke candidate. She becomes engaged to Ferdinand."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Detlinde",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Detlinde"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "ランツェナーヴェと手を組むが、貴族院で捕らえられる。",
+        "en": "She sides with Lanzenave but is taken captive at the Royal Academy."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "georgine", "from": "p4", "kind": "biological"}
+  ]
+}

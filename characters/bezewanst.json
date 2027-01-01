@@ -1,0 +1,45 @@
+{
+  "id": "bezewanst",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "神殿長",
+        "en": "High Bishop"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェスト神殿の長。マインの身分を知ると、家族に高圧的な態度を取る。",
+        "en": "The head of Ehrenfest's temple. He deals harshly with Myne's family after learning their social standing."
+      }
+    },
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ベーゼヴァンス",
+        "en": "Bezewanst"
+      },
+      "status": "dead",
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Bezewanst",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Bezewanst"
+          }
+        }
+      ],
+      "summary": {
+        "ja": "マインの誘拐に加担して捕らえられ、処刑される。",
+        "en": "He is arrested and executed for his role in the attempt to abduct Myne."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "veronica", "from": "p2", "to": "p2", "kind": "blood", "reveal_at": "p2"}
+  ]
+}

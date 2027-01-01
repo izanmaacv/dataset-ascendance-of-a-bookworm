@@ -1,0 +1,34 @@
+{
+  "id": "lestilaut",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "レスティラウト",
+        "en": "Lestilaut"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダンケルフェルガーの領主候補生。図書館の魔術具を巡り、エーレンフェストとディッターで争う。",
+        "en": "A Dunkelfelger archduke candidate who challenges Ehrenfest to ditter over the library's magic tools."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lestilaut",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Lestilaut"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "hannelore", "from": "p4", "kind": "blood"},
+    {"type": "hostile", "target": "myne", "from": "p4", "to": "p5", "label": {"ja": "ディッターの対戦相手", "en": "Ditter rivals"}}
+  ]
+}

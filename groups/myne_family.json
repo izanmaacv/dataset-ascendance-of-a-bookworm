@@ -1,0 +1,36 @@
+{
+  "id": "myne_family",
+  "category": "house",
+  "appear_at": "p1",
+  "color": "#b45309",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "マインの家族",
+        "en": "Myne's Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "エーレンフェストの下町で暮らす、マインの生まれ育った家族。",
+        "en": "The lower-city family in Ehrenfest that Myne was born into."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "エーレンフェストの下町からアレキサンドリアへ移った、ローゼマインの生まれ育った家族。",
+        "en": "Rozemyne's birth family, who move from Ehrenfest's lower city to Alexandria."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "myne", "from": "p1", "role": {"ja": "娘", "en": "Daughter"}},
+    {"id": "gunther", "from": "p1", "role": {"ja": "父", "en": "Father"}},
+    {"id": "effa", "from": "p1", "role": {"ja": "母", "en": "Mother"}},
+    {"id": "tuuli", "from": "p1", "role": {"ja": "姉", "en": "Older sister"}},
+    {"id": "kamil", "from": "p2", "role": {"ja": "弟", "en": "Younger brother"}}
+  ],
+  "relations": []
+}

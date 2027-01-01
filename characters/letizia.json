@@ -1,0 +1,34 @@
+{
+  "id": "letizia",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "レティーツィア",
+        "en": "Letizia"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハに迎えられた幼い領主候補生。",
+        "en": "A young archduke candidate brought into Ahrensbach's ruling family."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Letizia",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Letizia"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "disciple_of", "target": "ferdinand", "from": "p5", "label": {"ja": "領主候補生の指導", "en": "Archduke candidate training"}},
+    {"type": "engaged", "target": "hildebrand", "from": "p4", "label": {"ja": "婚約の取り決め", "en": "Arranged betrothal"}}
+  ]
+}

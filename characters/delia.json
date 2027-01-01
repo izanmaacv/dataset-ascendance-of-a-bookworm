@@ -1,0 +1,33 @@
+{
+  "id": "delia",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "デリア",
+        "en": "Delia"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "神殿長の意向でマインの側仕えになるが、ディルクを巡る事件の後は孤児院で暮らす。",
+        "en": "An attendant assigned to Myne by the High Bishop. After the incident involving Dirk, she lives in the orphanage."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Delia",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Delia"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p2", "to": "p2"}
+  ]
+}

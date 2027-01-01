@@ -1,0 +1,34 @@
+{
+  "id": "charlotte",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "シャルロッテ",
+        "en": "Charlotte"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ジルヴェスターの娘。姉となったローゼマインを慕う。",
+        "en": "Sylvester's daughter, who looks up to her new adoptive sister Rozemyne."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Charlotte",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Charlotte"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "sylvester", "from": "p3", "kind": "biological"},
+    {"type": "child_of", "target": "florencia", "from": "p3", "kind": "biological"}
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kamil",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "カミル",
+        "en": "Kamil"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ギュンターとエーファの間に生まれた、トゥーリとマインの弟。",
+        "en": "The newborn son of Gunther and Effa and younger brother of Tuuli and Myne."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Kamil",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Kamil"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "gunther", "from": "p2", "kind": "biological"},
+    {"type": "child_of", "target": "effa", "from": "p2", "kind": "biological"}
+  ]
+}

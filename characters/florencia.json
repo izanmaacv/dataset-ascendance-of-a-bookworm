@@ -1,0 +1,31 @@
+{
+  "id": "florencia",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "フロレンツィア",
+        "en": "Florencia"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ジルヴェスターの第一夫人。洗礼式を終えたローゼマインを養女として迎える。",
+        "en": "Sylvester's first wife. She welcomes Rozemyne into the family after her baptism."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Florencia",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Florencia"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

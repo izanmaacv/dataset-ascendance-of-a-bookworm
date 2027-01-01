@@ -1,0 +1,40 @@
+{
+  "id": "sigiswald",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ジギスヴァルト",
+        "en": "Sigiswald"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ユルゲンシュミットの第一王子。王位を巡る思惑からエグランティーヌに求婚する。",
+        "en": "Yurgenschmidt's first prince. He pursues Eglantine's hand with the throne in mind."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sigiswald",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sigiswald"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "王位には就かず、新設されたコリンツダウムを治める。",
+        "en": "He does not take the throne and instead rules the newly established duchy of Korinthsdaum."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "anastasius", "from": "p4"}
+  ]
+}

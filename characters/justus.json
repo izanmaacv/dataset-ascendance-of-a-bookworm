@@ -1,0 +1,33 @@
+{
+  "id": "justus",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ユストクス",
+        "en": "Justus"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "フェルディナンドの側近。変装を使って下町で情報を集める。",
+        "en": "One of Ferdinand's retainers, who uses disguises to gather information in the lower city."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Justus",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Justus"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "ferdinand", "from": "p3"}
+  ]
+}

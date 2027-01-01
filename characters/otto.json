@@ -1,0 +1,40 @@
+{
+  "id": "otto",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "オットー",
+        "en": "Otto"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "元旅商人の門番。マインに文字を教え、ルッツをベンノに引き合わせる。",
+        "en": "A former traveling merchant turned gate guard. He teaches Myne letters and introduces Lutz to Benno."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Otto",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Otto"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "コリンナとともにギルベルタ商会の経営を引き継ぐ。",
+        "en": "He takes over the Gilberta Company alongside Corinna."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "corinna", "from": "p1"}
+  ]
+}

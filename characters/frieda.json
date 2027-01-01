@@ -1,0 +1,33 @@
+{
+  "id": "frieda",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "フリーダ",
+        "en": "Freida"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "商業ギルド長の孫。マインと同じ身食いで、商売にも関心がある。",
+        "en": "The Merchant's Guild guildmaster's granddaughter. She shares Myne's Devouring and has a keen interest in business."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Freida",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Freida"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "friend", "target": "myne", "from": "p1"}
+  ]
+}

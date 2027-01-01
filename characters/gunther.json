@@ -1,0 +1,33 @@
+{
+  "id": "gunther",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ギュンター",
+        "en": "Gunther"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "街の門を守る兵士。エーファと子どもたちを大切にしている。",
+        "en": "A soldier who guards the city gates and dotes on Effa and their children."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gunther",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gunther"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "effa", "from": "p1"}
+  ]
+}

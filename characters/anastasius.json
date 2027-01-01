@@ -1,0 +1,33 @@
+{
+  "id": "anastasius",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "アナスタージウス",
+        "en": "Anastasius"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ユルゲンシュミットの第二王子。ローゼマインに恋の相談をし、やがてエグランティーヌと結婚する。",
+        "en": "Yurgenschmidt's second prince. He asks Rozemyne for advice and goes on to marry Eglantine."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Anastasius",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Anastasius"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "eglantine", "from": "p4"}
+  ]
+}

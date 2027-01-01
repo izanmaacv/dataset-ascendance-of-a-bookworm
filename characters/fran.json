@@ -1,0 +1,33 @@
+{
+  "id": "fran",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "フラン",
+        "en": "Fran"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "フェルディナンドの下からマインの側仕えに移り、神殿での作法を教える。",
+        "en": "A former attendant of Ferdinand who joins Myne's staff and teaches her temple etiquette."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Fran",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Fran"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p2"}
+  ]
+}

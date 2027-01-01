@@ -1,0 +1,39 @@
+{
+  "id": "ahrensbach",
+  "category": "nation",
+  "appear_at": "p2",
+  "color": "#be185d",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "アーレンスバッハ",
+        "en": "Ahrensbach"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "エーレンフェストと境を接する領地。ビンデバルト伯爵の出身地。",
+        "en": "A neighboring duchy of Ehrenfest and the home of Count Bindewald."
+      }
+    },
+    {
+      "from": "p5_2",
+      "status": "dissolved",
+      "summary": {
+        "ja": "礎が奪われ、領地はアレキサンドリアとして再編される。",
+        "en": "Its foundation is taken, and the duchy is reorganized as Alexandria."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "georgine", "from": "p3", "to": "p4", "role": {"ja": "領主の第一夫人", "en": "Archduke's first wife"}},
+    {"id": "georgine", "from": "p5", "to": "p5", "role": {"ja": "前領主の妻", "en": "Widow of the previous archduke"}},
+    {"id": "detlinde", "from": "p4", "to": "p5", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "letizia", "from": "p4", "to": "p5", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "ferdinand", "from": "p4", "to": "p5", "role": {"ja": "滞在", "en": "Resident"}},
+    {"id": "eckhart", "from": "p4", "to": "p5", "role": {"ja": "フェルディナンドの側近", "en": "Ferdinand's retainer"}},
+    {"id": "justus", "from": "p4", "to": "p5", "role": {"ja": "フェルディナンドの側近", "en": "Ferdinand's retainer"}}
+  ],
+  "relations": []
+}

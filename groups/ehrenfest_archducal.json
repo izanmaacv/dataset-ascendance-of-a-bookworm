@@ -1,0 +1,33 @@
+{
+  "id": "ehrenfest_archducal",
+  "category": "house",
+  "appear_at": "p2",
+  "color": "#1d4ed8",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "エーレンフェスト領主一族",
+        "en": "Ehrenfest Archducal Family"
+      },
+      "status": "active",
+      "summary": {
+        "ja": "アウブ・エーレンフェストとその一族。",
+        "en": "The ruling house of Ehrenfest, headed by its archduke."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "sylvester", "from": "p2", "role": {"ja": "領主", "en": "Archduke"}},
+    {"id": "florencia", "from": "p3", "role": {"ja": "第一夫人", "en": "First wife"}},
+    {"id": "wilfried", "from": "p3", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "charlotte", "from": "p3", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
+    {"id": "melchior", "from": "p3", "role": {"ja": "領主の息子", "en": "Archduke's son"}},
+    {"id": "myne", "from": "p3", "to": "p5", "role": {"ja": "ジルヴェスターの養女", "en": "Sylvester's adopted daughter"}, "primary": true},
+    {"id": "ferdinand", "from": "p2", "to": "p3", "role": {"ja": "領主の異母弟", "en": "Archduke's half brother"}},
+    {"id": "bonifatius", "from": "p3", "role": {"ja": "先代領主の兄", "en": "Previous archduke's brother"}},
+    {"id": "veronica", "from": "p2", "role": {"ja": "領主の母", "en": "Archduke's mother"}}
+  ],
+  "relations": []
+}

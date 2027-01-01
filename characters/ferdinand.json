@@ -1,0 +1,74 @@
+{
+  "id": "ferdinand",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "神官長",
+        "en": "High Priest"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの神官長。マインが神殿で働く条件を家族と話し合う。",
+        "en": "Ehrenfest's High Priest. He negotiates with Myne's family about the terms of her work at the temple."
+      }
+    },
+    {
+      "from": "p2",
+      "name": {
+        "ja": "フェルディナンド",
+        "en": "Ferdinand"
+      },
+      "summary": {
+        "ja": "神官長としてマインの教育を引き受ける。ジルヴェスターの異母弟だと判明する。",
+        "en": "The High Priest takes charge of Myne's education. He is revealed to be Sylvester's half brother."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Ferdinand",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Ferdinand"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p3",
+      "summary": {
+        "ja": "ローゼマインの後見人となり、神殿の務めや貴族としての学びを支える。",
+        "en": "He becomes Rozemyne's guardian and guides her in temple duties and noble society."
+      }
+    },
+    {
+      "from": "p4",
+      "summary": {
+        "ja": "神官長を退き、ディートリンデの婚約者としてアーレンスバッハへ赴く。",
+        "en": "He steps down as High Priest and departs for Ahrensbach as Detlinde's fiancé."
+      }
+    },
+    {
+      "from": "p5",
+      "summary": {
+        "ja": "ローゼマインに救出され、ランツェナーヴェ勢力を抑えるため貴族院へ向かう。",
+        "en": "Rozemyne rescues him, and he heads to the Royal Academy to stop the Lanzenave forces."
+      }
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "ローゼマインと婚約し、アレキサンドリアで彼女を支える。",
+        "en": "He becomes engaged to Rozemyne and supports her in Alexandria."
+      }
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "sylvester", "from": "p2", "kind": "half", "reveal_at": "p2"},
+    {"type": "engaged", "target": "detlinde", "from": "p4", "to": "p4"},
+    {"type": "hostile", "target": "detlinde", "from": "p5"}
+  ]
+}

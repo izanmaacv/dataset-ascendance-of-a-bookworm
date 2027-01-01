@@ -1,0 +1,31 @@
+{
+  "id": "veronica",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ヴェローニカ",
+        "en": "Veronica"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ジルヴェスターの母。領主の許可証を偽造し、白の塔に幽閉される。",
+        "en": "Sylvester's mother. She is confined to the Ivory Tower for forging an archducal permit."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Veronica",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Veronica"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

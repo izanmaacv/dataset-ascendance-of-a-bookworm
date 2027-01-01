@@ -1,0 +1,33 @@
+{
+  "id": "wilma",
+  "appear_at": "p2",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "ヴィルマ",
+        "en": "Wilma"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "絵が得意な灰色巫女。マインに仕え、孤児院で子どもたちの世話をする。",
+        "en": "A gray shrine maiden with a gift for drawing. She serves Myne and looks after the orphanage children."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Wilma",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Wilma"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p2"}
+  ]
+}
