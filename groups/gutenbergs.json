@@ -1,0 +1,30 @@
+{
+  "id": "gutenbergs",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#92400e",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "グーテンベルク",
+        "en": "Gutenbergs"
+      },
+      "summary": {
+        "ja": "活字や印刷機など、印刷の技術を開発する職人たち。",
+        "en": "Artisans who develop printing technology, including metal type and presses."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "johann", "from": "p3"},
+    {"id": "ingo", "from": "p3"},
+    {"id": "zack", "from": "p3"},
+    {"id": "heidi", "from": "p3"},
+    {"id": "josef", "from": "p3"},
+    {"id": "dimo", "from": "p5"}
+  ],
+  "relations": []
+}

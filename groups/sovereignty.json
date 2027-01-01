@@ -21,10 +21,13 @@
   "members": [
     {"id": "anastasius", "from": "p4", "to": "p5", "role": {"ja": "第二王子", "en": "Second prince"}},
     {"id": "anastasius", "from": "p5_2", "role": {"ja": "ツェントの夫", "en": "Husband of the Zent"}},
-    {"id": "eglantine", "from": "p4", "to": "p5", "role": {"ja": "第二王子の妻", "en": "Wife of the second prince"}},
-    {"id": "eglantine", "from": "p5_2", "role": {"ja": "ツェント", "en": "Zent"}},
     {"id": "sigiswald", "from": "p4", "to": "p5", "role": {"ja": "第一王子", "en": "First prince"}},
-    {"id": "hildebrand", "from": "p4", "to": "p5", "role": {"ja": "第三王子", "en": "Third prince"}}
+    {"id": "hildebrand", "from": "p4", "to": "p5", "role": {"ja": "第三王子", "en": "Third prince"}},
+    {"id": "eglantine", "from": "p5", "primary": true},
+    {"id": "trauerqual", "from": "p4", "to": "p5"},
+    {"id": "raublut", "from": "p5", "to": "p5"},
+    {"id": "hortensia", "from": "p5", "primary": true},
+    {"id": "adolphine", "from": "p5", "to": "p5"}
   ],
   "relations": []
 }

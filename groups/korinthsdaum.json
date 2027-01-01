@@ -1,0 +1,25 @@
+{
+  "id": "korinthsdaum",
+  "category": "nation",
+  "appear_at": "p5_2",
+  "color": "#a16207",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "コリンツダウム",
+        "en": "Korinthsdaum"
+      },
+      "summary": {
+        "ja": "政変後に成立し、ジギスヴァルトが治める領地。",
+        "en": "A new duchy established after the upheaval, ruled by Sigiswald."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "sigiswald", "from": "p5_2"}
+  ],
+  "relations": []
+}

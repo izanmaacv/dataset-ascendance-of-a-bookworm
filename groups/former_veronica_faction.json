@@ -1,0 +1,29 @@
+{
+  "id": "former_veronica_faction",
+  "category": "faction",
+  "appear_at": "p3",
+  "color": "#9d174d",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "旧ヴェローニカ派",
+        "en": "Former Veronica faction"
+      },
+      "summary": {
+        "ja": "失脚したヴェローニカを支持していた貴族とその家々。",
+        "en": "Nobles and houses formerly aligned with Veronica."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "ehrenfest", "from": "p3"}
+  ],
+  "members": [
+    {"id": "veronica", "from": "p3", "role": {"ja": "失脚した中心人物", "en": "Deposed figurehead"}},
+    {"id": "roderick", "from": "p4", "to": "p4"},
+    {"id": "grausam", "from": "p5", "to": "p5"}
+  ],
+  "relations": []
+}

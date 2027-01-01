@@ -1,0 +1,33 @@
+{
+  "id": "sergius",
+  "appear_at": "p4",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ゼルギウス",
+        "en": "Sergius"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハでフェルディナンドに付けられた側仕え。",
+        "en": "An attendant assigned to Ferdinand in Ahrensbach."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/460/",
+            "en": "https://ncode.syosetu.com/n4830bu/460/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "ferdinand", "from": "p4"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "italian_restaurant",
+  "category": "organization",
+  "appear_at": "p3",
+  "color": "#b45309",
+  "states": [
+    {
+      "from": "p3",
+      "status": "active",
+      "name": {
+        "ja": "イタリアンレストラン",
+        "en": "Italian Restaurant"
+      },
+      "summary": {
+        "ja": "マインの考案した料理を提供する下町の店。",
+        "en": "A lower-city restaurant that serves dishes introduced by Myne."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "benno", "from": "p3", "to": "p3", "role": {"ja": "創業に協力", "en": "Helped launch the restaurant"}}
+  ],
+  "relations": []
+}

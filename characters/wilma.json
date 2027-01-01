@@ -25,9 +25,16 @@
           }
         }
       ]
+    },
+    {
+      "from": "p5_2",
+      "summary": {
+        "ja": "エーレンフェストに残り、孤児院の世話を続ける。",
+        "en": "She remains in Ehrenfest and continues caring for the orphanage."
+      }
     }
   ],
   "relations": [
-    {"type": "serves", "target": "myne", "from": "p2"}
+    {"type": "serves", "target": "myne", "from": "p2", "to": "p5"}
   ]
 }

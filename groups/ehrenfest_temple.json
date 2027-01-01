@@ -19,17 +19,21 @@
   ],
   "belongs_to": [],
   "members": [
-    {"id": "ferdinand", "from": "p1", "to": "p3", "role": {"ja": "神官長", "en": "High Priest"}},
-    {"id": "bezewanst", "from": "p1", "to": "p1", "role": {"ja": "神殿長", "en": "High Bishop"}},
-    {"id": "myne", "from": "p2", "to": "p2", "role": {"ja": "青色巫女見習い", "en": "Apprentice blue shrine maiden"}},
-    {"id": "myne", "from": "p3", "to": "p5", "role": {"ja": "神殿長", "en": "High Bishop"}},
-    {"id": "fran", "from": "p2", "to": "p5", "role": {"ja": "側仕え", "en": "Attendant"}},
-    {"id": "gil", "from": "p2", "to": "p5", "role": {"ja": "側仕え", "en": "Attendant"}},
-    {"id": "delia", "from": "p2", "role": {"ja": "孤児院", "en": "Orphanage"}},
-    {"id": "wilma", "from": "p2", "to": "p5", "role": {"ja": "孤児院の世話役", "en": "Orphanage caretaker"}},
-    {"id": "rosina", "from": "p2", "to": "p2", "role": {"ja": "側仕え・楽師", "en": "Attendant and musician"}},
-    {"id": "hartmut", "from": "p4", "to": "p5", "role": {"ja": "神官長", "en": "High Priest"}},
-    {"id": "melchior", "from": "p5_2", "role": {"ja": "神殿長", "en": "High Bishop"}}
+    {"id": "ferdinand", "from": "p1", "to": "p3", "role": {"ja": "神官長", "en": "High Priest"}, "primary": true},
+    {"id": "bezewanst", "from": "p1", "to": "p2", "role": {"ja": "神殿長", "en": "High Bishop"}, "primary": true},
+    {"id": "myne", "from": "p3", "to": "p5", "role": {"ja": "神殿長", "en": "High Bishop"}, "primary": true},
+    {"id": "fran", "from": "p2", "to": "p5", "role": {"ja": "側仕え", "en": "Attendant"}, "primary": true},
+    {"id": "gil", "from": "p2", "role": {"ja": "側仕え", "en": "Attendant"}, "primary": true},
+    {"id": "delia", "from": "p2", "role": {"ja": "孤児院", "en": "Orphanage"}, "primary": true},
+    {"id": "wilma", "from": "p2", "role": {"ja": "孤児院の世話役", "en": "Orphanage caretaker"}, "primary": true},
+    {"id": "rosina", "from": "p2", "to": "p2", "role": {"ja": "側仕え・楽師", "en": "Attendant and musician"}, "primary": true},
+    {"id": "hartmut", "from": "p4", "to": "p5", "role": {"ja": "神官長", "en": "High Priest"}, "primary": true},
+    {"id": "melchior", "from": "p5_2", "role": {"ja": "神殿長", "en": "High Bishop"}, "primary": true},
+    {"id": "myne", "from": "p2", "to": "p2", "role": {"ja": "巫女見習い", "en": "Apprentice shrine maiden"}, "primary": true},
+    {"id": "dirk", "from": "p2", "primary": true},
+    {"id": "egmont", "from": "p2", "to": "p4", "primary": true},
+    {"id": "kampfer", "from": "p3", "primary": true},
+    {"id": "frietack", "from": "p3", "primary": true}
   ],
   "relations": []
 }

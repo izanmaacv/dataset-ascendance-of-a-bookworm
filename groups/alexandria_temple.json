@@ -1,0 +1,27 @@
+{
+  "id": "alexandria_temple",
+  "category": "organization",
+  "appear_at": "p5_2",
+  "color": "#047857",
+  "states": [
+    {
+      "from": "p5_2",
+      "status": "active",
+      "name": {
+        "ja": "アレキサンドリア神殿",
+        "en": "Alexandria temple"
+      },
+      "summary": {
+        "ja": "新領地の神殿。エーレンフェストから来た側仕えも働く。",
+        "en": "The new duchy's temple, staffed in part by attendants from Ehrenfest."
+      }
+    }
+  ],
+  "belongs_to": [],
+  "members": [
+    {"id": "ferdinand", "from": "p5_2"},
+    {"id": "fran", "from": "p5_2"},
+    {"id": "letizia", "from": "p5_2"}
+  ],
+  "relations": []
+}

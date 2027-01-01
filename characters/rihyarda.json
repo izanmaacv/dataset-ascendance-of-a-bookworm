@@ -1,0 +1,33 @@
+{
+  "id": "rihyarda",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "リヒャルダ",
+        "en": "Rihyarda"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ローゼマインに付けられた経験豊かな側仕え。",
+        "en": "An experienced attendant assigned to Rozemyne."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/183/",
+            "en": "https://ncode.syosetu.com/n4830bu/183/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p3", "to": "p5"}
+  ]
+}

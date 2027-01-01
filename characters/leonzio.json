@@ -1,0 +1,31 @@
+{
+  "id": "leonzio",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "レオンツィオ",
+        "en": "Leonzio"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ランツェナーヴェからアーレンスバッハに来た王族。",
+        "en": "A royal from Lanzenave who comes to Ahrensbach."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/632/",
+            "en": "https://ncode.syosetu.com/n4830bu/632/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,31 @@
+{
+  "id": "gervasio",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ジェルヴァージオ",
+        "en": "Gervasio"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ランツェナーヴェの王。貴族院に入り、ツェントの座を狙う。",
+        "en": "The king of Lanzenave. He enters the Royal Academy and seeks the throne of Yurgenschmidt."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/637/",
+            "en": "https://ncode.syosetu.com/n4830bu/637/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,33 @@
+{
+  "id": "alstede",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "アルステーデ",
+        "en": "Alstede"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ディートリンデの姉。アーレンスバッハの礎を巡る計画に関わる。",
+        "en": "Detlinde's older sister. She is involved in the plot surrounding Ahrensbach's foundation."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/640/",
+            "en": "https://ncode.syosetu.com/n4830bu/640/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "detlinde", "from": "p5"}
+  ]
+}

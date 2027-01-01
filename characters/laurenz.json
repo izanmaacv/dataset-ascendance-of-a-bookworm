@@ -1,0 +1,33 @@
+{
+  "id": "laurenz",
+  "appear_at": "p5",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ラウレンツ",
+        "en": "Laurenz"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "旧ヴェローニカ派の家の騎士見習い。マティアスとともにローゼマインに名を捧げる。",
+        "en": "An apprentice knight from a former Veronica household who gives his name to Rozemyne alongside Matthias."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/462/",
+            "en": "https://ncode.syosetu.com/n4830bu/462/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "serves", "target": "myne", "from": "p5"}
+  ]
+}

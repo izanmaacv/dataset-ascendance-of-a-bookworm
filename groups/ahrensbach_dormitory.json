@@ -1,0 +1,38 @@
+{
+  "id": "ahrensbach_dormitory",
+  "category": "other",
+  "appear_at": "p4",
+  "color": "#9d174d",
+  "states": [
+    {
+      "from": "p4",
+      "status": "active",
+      "name": {
+        "ja": "アーレンスバッハ寮",
+        "en": "Ahrensbach dormitory"
+      },
+      "summary": {
+        "ja": "アーレンスバッハの生徒たちが貴族院で暮らす寮。",
+        "en": "The Royal Academy dormitory of Ahrensbach's students."
+      }
+    },
+    {
+      "from": "p5_2",
+      "status": "dissolved",
+      "summary": {
+        "ja": "領地の再編に伴い、旧領の寮は役目を終える。",
+        "en": "The former duchy’s dormitory ceases to serve its original role after the reorganization."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "royal_academy", "from": "p4"}
+  ],
+  "members": [
+    {"id": "detlinde", "from": "p4", "to": "p4"},
+    {"id": "raimund", "from": "p4", "to": "p5"}
+  ],
+  "relations": [
+    {"type": "subject_of", "target": "ahrensbach", "from": "p4", "to": "p5"}
+  ]
+}

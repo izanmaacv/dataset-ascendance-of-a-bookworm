@@ -1,0 +1,31 @@
+{
+  "id": "frietack",
+  "appear_at": "p3",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "フリターク",
+        "en": "Frietack"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ローゼマインを手伝い、神殿の実務を学ぶ青色神官。",
+        "en": "A blue priest who assists Rozemyne and learns to handle temple duties."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/219/",
+            "en": "https://ncode.syosetu.com/n4830bu/219/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

@@ -2,7 +2,7 @@
 
 日本語 | [English](README.en.md)
 
-[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用の人物相関データです。原作ライトノベル『本好きの下剋上 〜司書になるためには手段を選んでいられません〜』（Ascendance of a Bookworm）の第一部〜第五部を対象とし、人物47人、グループ9件、人物間の関係83件を収録しています。時間軸は全6時点で、それぞれの範囲を読み終えた時点の状態を表示します。
+[relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer) 用の人物相関データです。原作ライトノベル『本好きの下剋上 〜司書になるためには手段を選んでいられません〜』（Ascendance of a Bookworm）の第一部〜第五部を対象とし、人物95人、グループ46件、人物間の関係118件、グループ間の関係7件を収録しています。時間軸は全6時点で、それぞれの範囲を読み終えた時点の状態を表示します。
 
 ## 見る・使う
 
@@ -14,8 +14,9 @@
 
 | 項目 | 値 |
 |---|---|
-| データ形式（`schema_version`） | `1.0` |
-| 同梱ツール（`tools/dataset.mjs`） | `1.0.0` |
+| データ形式（`schema_version`） | `1.1` |
+| 対応するアプリ | `1.2.0` 以降 |
+| 同梱ツール（`tools/dataset.mjs`） | `1.2.0` |
 | 確認 | `node tools/dataset.mjs version` |
 
 ## 権利とライセンス
@@ -57,7 +58,8 @@ node tools/dataset.mjs build .
 ## 出典
 
 - [TOブックス公式サイト](https://www.tobooks.jp/booklove/)／[J-Novel Club](https://j-novel.club/series/ascendance-of-a-bookworm)：作品・刊行情報
-- [Ascendance of a Bookworm Wiki (Fandom)](https://ascendance-of-a-bookworm.fandom.com/wiki/Ascendance_of_a_Bookworm)：人物、出来事、関係。人物別ページは `external_links` に記載しています。
+- [香月美夜による原作ウェブ版](https://ncode.syosetu.com/n4830bu/)：人物や所属の参考。ネタバレの区切りはウェブ版の話数ではなく、書籍版の巻に従います。
+- [Ascendance of a Bookworm Wiki (Fandom)](https://ascendance-of-a-bookworm.fandom.com/wiki/Ascendance_of_a_Bookworm)：補足資料。人物別の参照先は `external_links` に記載しています。
 - [Wikipedia「本好きの下剋上」](https://ja.wikipedia.org/wiki/本好きの下剋上)：作品の概要
 
 外部リンク先には全編のネタバレが含まれることがあります。

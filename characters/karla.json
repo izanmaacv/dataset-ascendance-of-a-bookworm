@@ -1,0 +1,31 @@
+{
+  "id": "karla",
+  "appear_at": "p1",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "カルラ",
+        "en": "Karla"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ルッツの母。息子が商人を志すことに戸惑う。",
+        "en": "Lutz's mother. She has reservations about her son becoming a merchant."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "原作ウェブ版（ネタバレあり）",
+            "en": "Original web novel (spoilers)"
+          },
+          "url": {
+            "ja": "https://ncode.syosetu.com/n4830bu/55/",
+            "en": "https://ncode.syosetu.com/n4830bu/55/"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}
