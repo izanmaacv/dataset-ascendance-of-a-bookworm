@@ -1,6 +1,7 @@
 {
   "id": "josef",
   "appear_at": "p2",
+  "importance": "minor",
   "states": [
     {
       "from": "p2",
