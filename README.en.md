@@ -11,6 +11,7 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 3. Click the work title in the top left, select “Open local dataset.json,” and choose the saved file.
 
 This dataset opens with “Main characters only” by default; use the People selector to show minor characters (app 1.7.0+).
+Some people become minor from a specified point (for example, after death or departure) and disappear from the main-only view.
 
 ## Version
 
