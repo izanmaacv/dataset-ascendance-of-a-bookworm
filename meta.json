@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.4",
+  "schema_version": "1.5",
   "id": "ascendance-of-a-bookworm",
   "title": {
     "ja": "本好きの下剋上 〜司書になるためには手段を選んでいられません〜",
@@ -23,6 +23,7 @@
       "arrangement": "boxes",
       "direction_by": "nation",
       "lineage": ["child_of", "succeeds", "disciple_of"]
-    }
+    },
+    "tree": { "centers": ["myne", "sylvester", "karstedt"] }
   }
 }

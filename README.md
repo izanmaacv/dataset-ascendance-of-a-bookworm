@@ -17,9 +17,9 @@
 
 | 項目 | 値 |
 |---|---|
-| データ形式（`schema_version`） | `1.4` |
-| 対応するアプリ | `1.8.0` 以降 |
-| 同梱ツール（`tools/dataset.mjs`） | `1.8.0` |
+| データ形式（`schema_version`） | `1.5` |
+| 対応するアプリ | `1.9.0` 以降 |
+| 同梱ツール（`tools/dataset.mjs`） | `1.9.0` |
 | 確認 | `node tools/dataset.mjs version` |
 
 ## 権利とライセンス
