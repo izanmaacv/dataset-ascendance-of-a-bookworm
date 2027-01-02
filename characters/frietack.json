@@ -1,6 +1,7 @@
 {
   "id": "frietack",
   "appear_at": "p3",
+  "importance": "minor",
   "states": [
     {
       "from": "p3",

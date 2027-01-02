@@ -1,6 +1,7 @@
 {
   "id": "laurenz",
   "appear_at": "p5",
+  "importance": "minor",
   "states": [
     {
       "from": "p5",

@@ -1,6 +1,7 @@
 {
   "id": "konrad",
   "appear_at": "p4",
+  "importance": "minor",
   "states": [
     {
       "from": "p4",

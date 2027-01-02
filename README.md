@@ -10,13 +10,15 @@
 2. [相関図ビューアー](https://relationship-visualizer.izanma-acv.workers.dev/) を開きます。
 3. 左上の作品名 → 「手元の dataset.json を開く」の順に選び、保存したファイルを開きます。
 
+このデータは「主要人物のみ」で開きます。「人物」セレクターから脇役も表示できます（アプリ 1.7.0 以降）。
+
 ## バージョン
 
 | 項目 | 値 |
 |---|---|
-| データ形式（`schema_version`） | `1.1` |
-| 対応するアプリ | `1.2.0` 以降 |
-| 同梱ツール（`tools/dataset.mjs`） | `1.2.0` |
+| データ形式（`schema_version`） | `1.3` |
+| 対応するアプリ | `1.7.0` 以降 |
+| 同梱ツール（`tools/dataset.mjs`） | `1.7.0` |
 | 確認 | `node tools/dataset.mjs version` |
 
 ## 権利とライセンス
