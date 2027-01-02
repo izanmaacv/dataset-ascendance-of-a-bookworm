@@ -39,7 +39,8 @@
     {"id": "strahl", "from": "p5", "to": "p5"},
     {"id": "sergius", "from": "p4", "to": "p5"},
     {"id": "fairseele", "from": "p5", "to": "p5"},
-    {"id": "alstede", "from": "p5", "to": "p5"}
+    {"id": "alstede", "from": "p5", "to": "p5"},
+    {"id": "grausam", "from": "p5", "to": "p5", "role": {"ja": "ゲオルギーネの側近", "en": "Georgine's retainer"}, "primary": true}
   ],
   "relations": []
 }
