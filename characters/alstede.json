@@ -30,6 +30,7 @@
   ],
   "relations": [
     {"type": "child_of", "target": "georgine", "from": "p5", "kind": "biological", "reveal_at": "p5"},
-    {"type": "child_of", "target": "gieselfried", "from": "p5", "kind": "biological", "reveal_at": "p5"}
+    {"type": "child_of", "target": "gieselfried", "from": "p5", "kind": "biological", "reveal_at": "p5"},
+    {"type": "spouse", "target": "blasius", "from": "p5", "reveal_at": "p5"}
   ]
 }
