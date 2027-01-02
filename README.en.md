@@ -2,7 +2,7 @@
 
 [日本語](README.md) | English
 
-A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 119 people, 47 groups, 176 person-to-person relations, and 15 group-to-group relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
+A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 119 people, 47 groups, 178 person-to-person relations, and 15 group-to-group relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
 
 ## View and use
 
