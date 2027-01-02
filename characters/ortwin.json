@@ -28,5 +28,7 @@
       ]
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "child_of", "target": "aub_drewanchel", "from": "p4", "kind": "biological", "reveal_at": "p4"}
+  ]
 }

@@ -35,6 +35,7 @@
     }
   ],
   "relations": [
-    {"type": "child_of", "target": "trauerqual", "from": "p4", "kind": "biological"}
+    {"type": "child_of", "target": "trauerqual", "from": "p4", "kind": "biological"},
+    {"type": "child_of", "target": "ralfrieda", "from": "p5", "kind": "biological", "reveal_at": "p5"}
   ]
 }

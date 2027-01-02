@@ -1,0 +1,50 @@
+{
+  "id": "adelbert",
+  "appear_at": "p2",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "先代アウブ・エーレンフェスト",
+        "en": "Previous Aub Ehrenfest"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "第六代アウブ・エーレンフェスト。ヴェローニカの夫。",
+        "en": "The sixth Aub Ehrenfest and Veronica's husband."
+      }
+    },
+    {
+      "from": "p5",
+      "reveal_at": "p5",
+      "aliases": {
+        "ja": [
+          "アーデルベルト"
+        ],
+        "en": [
+          "Adelbert"
+        ]
+      },
+      "summary": {
+        "ja": "本名はアーデルベルト。",
+        "en": "His name is revealed as Adelbert."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Adelbert",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Adelbert"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "veronica", "from": "p2", "reveal_at": "p2"}
+  ]
+}

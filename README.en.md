@@ -2,7 +2,7 @@
 
 [日本語](README.md) | English
 
-A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 95 people, 46 groups, 118 person-to-person relations, and 7 group-to-group relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
+A relationship dataset for [relationship-visualizer](https://github.com/izanmaacv/relationship-visualizer), covering Parts 1–5 of the original *Ascendance of a Bookworm* light novels (本好きの下剋上 〜司書になるためには手段を選んでいられません〜). It contains 119 people, 47 groups, 175 person-to-person relations, and 15 group-to-group relations. The timeline has six discrete points, each showing a snapshot after finishing the indicated reading range.
 
 ## View and use
 
@@ -56,6 +56,7 @@ After editing the data, run `build` and commit the generated `dist/dataset.json`
 - **Timeline:** Parts 1–4 each have one point. Part 5 splits at Volume 11 into “Part 5: Avatar of a Goddess, Vol. 1–10” (`p5`) and “Part 5: Avatar of a Goddess, Vol. 11–12” (`p5_2`). To avoid spoilers, the labels distinguish the two points by volume range, not by event.
 - **Name changes:** Myne and Rozemyne share one person ID. Part 3 changes the displayed name through `states` and adds the earlier name to `aliases`.
 - **Parentage and adoption:** The `kind` of a `child_of` relation distinguishes biological (`biological`) and adoptive (`adoptive`) ties, among others.
+- **Non-biological parentage:** Step, adoptive, and foster parent-child ties use `child_of` with the corresponding `kind`. Examples include Ferdinand’s stepmother, the adoptive fathers of Eglantine and Letizia, and Rozemyne’s cover-story mother.
 - **Spoiler protection:** `appear_at` controls when a person or group appears, and `reveal_at` controls when a fact is shown. Character states, relationships, and group memberships are recorded by part.
 
 ## Sources
@@ -70,4 +71,4 @@ External links may contain spoilers for all five parts.
 | Detail | How it is represented |
 |---|---|
 | Karstedt, Elvira, and Rozemyne | Karstedt and Elvira are recorded as baptismal parents (`foster`), distinct from formal adoption (`adoptive`). |
-| Ferdinand’s hidden parentage | No parentage relation is recorded; only the revealed sibling relationship with Sylvester is included. |
+| Ferdinand’s parentage | His relationships with Adelbert, Seradina, and Irmhilde are recorded from their respective reveal points. |

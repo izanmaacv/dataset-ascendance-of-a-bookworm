@@ -1,0 +1,32 @@
+{
+  "id": "sieglinde",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ジークリンデ",
+        "en": "Sieglinde"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダンケルフェルガーの第一夫人。ハンネローレとレティラウトの母。",
+        "en": "First wife of Dunkelfelger and mother of Hannelore and Lestilaut."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sieglinde",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sieglinde"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

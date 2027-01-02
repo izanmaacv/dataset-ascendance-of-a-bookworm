@@ -20,7 +20,8 @@
   "belongs_to": [],
   "members": [
     {"id": "eglantine", "from": "p4", "role": {"ja": "出身", "en": "Origin"}, "primary": false},
-    {"id": "hortensia", "from": "p5", "role": {"ja": "出身", "en": "Origin"}, "primary": false}
+    {"id": "hortensia", "from": "p5", "role": {"ja": "出身", "en": "Origin"}, "primary": false},
+    {"id": "prev_aub_klassenberg", "from": "p4"}
   ],
   "relations": []
 }

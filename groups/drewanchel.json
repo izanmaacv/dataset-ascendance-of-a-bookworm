@@ -21,7 +21,8 @@
   "members": [
     {"id": "ortwin", "from": "p4"},
     {"id": "adolphine", "from": "p4", "to": "p4"},
-    {"id": "adolphine", "from": "p5_2"}
+    {"id": "adolphine", "from": "p5_2"},
+    {"id": "aub_drewanchel", "from": "p4", "role": {"ja": "アウブ", "en": "Aub"}}
   ],
   "relations": []
 }

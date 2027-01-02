@@ -35,7 +35,7 @@
     }
   ],
   "relations": [
-    {"type": "sibling", "target": "ortwin", "from": "p4"},
-    {"type": "spouse", "target": "sigiswald", "from": "p5", "to": "p5"}
+    {"type": "spouse", "target": "sigiswald", "from": "p5", "to": "p5"},
+    {"type": "child_of", "target": "aub_drewanchel", "from": "p4", "kind": "biological", "reveal_at": "p4"}
   ]
 }

@@ -28,5 +28,8 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "spouse", "target": "magdalena", "from": "p4", "reveal_at": "p4"},
+    {"type": "spouse", "target": "ralfrieda", "from": "p5", "reveal_at": "p5"}
+  ]
 }

@@ -1,0 +1,35 @@
+{
+  "id": "nikolaus",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ニコラウス",
+        "en": "Nikolaus"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "カルステッドとトルデリーデの息子。",
+        "en": "Son of Karstedt and Trudeliede."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Nikolaus",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Nikolaus"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "karstedt", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "child_of", "target": "trudeliede", "from": "p4", "kind": "biological", "reveal_at": "p4"}
+  ]
+}
