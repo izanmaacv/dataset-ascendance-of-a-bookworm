@@ -1,4 +1,4 @@
-// relationship-visualizer v1.8.0（a106959）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
+// relationship-visualizer v1.9.0（fc47ea7）の scripts/dataset.ts から生成。手で編集しない。relationship-visualizer（MIT License, Copyright (c) 2026 izanmaacv）とZod（MIT License, Copyright (c) 2025 Colin McDonnell）を含む。
 var __defProp = Object.defineProperty;
 var __export = (target, all) => {
   for (var name in all)
@@ -286,6 +286,13 @@ function validateDataset({ meta: meta3, characters, groups }) {
       'states \u306E importance \u306F\u5F62\u5F0F 1.4 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.4" \u306B\u3057\u3066\u304F\u3060\u3055\u3044'
     );
   }
+  const supportsTreeCenters = schemaMajor > 1 || schemaMajor === 1 && schemaMinor >= 5;
+  if (!supportsTreeCenters && meta3.layout?.tree?.centers !== void 0) {
+    error62(
+      "meta.layout.tree.centers",
+      'layout.tree.centers \u306F\u5F62\u5F0F 1.5 \u4EE5\u964D\u3067\u4F7F\u3048\u307E\u3059\u3002schema_version \u3092 "1.5" \u306B\u3057\u3066\u304F\u3060\u3055\u3044'
+    );
+  }
   const scale = createTimeScale(meta3);
   const types = relationTypesFor(meta3);
   const ranks = new Set((meta3.ranks ?? []).map((r) => r.id));
@@ -396,6 +403,9 @@ function validateDataset({ meta: meta3, characters, groups }) {
   }
   for (const person of meta3.layout?.network?.axis ?? []) {
     if (!characters.some((c) => c.id === person)) error62("meta.layout", `\u5B58\u5728\u3057\u306A\u3044\u4EBA\u7269\u3067\u3059: ${person}`);
+  }
+  for (const person of meta3.layout?.tree?.centers ?? []) {
+    if (!characterById.has(person)) error62("meta.layout.tree.centers", `\u5B58\u5728\u3057\u306A\u3044\u4EBA\u7269\u3067\u3059: ${person}`);
   }
   for (const type of Object.keys(meta3.layout?.network?.relation_strength ?? {})) {
     if (!types[type]) error62("meta.layout", `\u672A\u5B9A\u7FA9\u306E\u95A2\u4FC2\u3067\u3059: ${type}`);
@@ -529,8 +539,8 @@ function validateDataset({ meta: meta3, characters, groups }) {
 }
 
 // src/schema/version.ts
-var APP_VERSION = "1.8.0";
-var FORMAT_VERSION = "1.4";
+var APP_VERSION = "1.9.0";
+var FORMAT_VERSION = "1.5";
 function checkFormatVersion(v) {
   if (v === "0.1") return { ok: true, legacy: true };
   if (typeof v !== "string") return { ok: false, message: "\u5BFE\u5FDC\u3057\u3066\u3044\u306A\u3044\u5F62\u5F0F\u306E\u756A\u53F7\u3067\u3059" };
@@ -20383,6 +20393,7 @@ var layout = external_exports.strictObject({
     direction_pull: strength.optional()
   }).optional(),
   tree: external_exports.strictObject({
+    centers: external_exports.array(id).min(1).optional(),
     generations: external_exports.union([external_exports.number().int().min(1), external_exports.literal("all")]).optional(),
     primary_parent: external_exports.enum(["adoptive", "biological"]).optional()
   }).optional(),
