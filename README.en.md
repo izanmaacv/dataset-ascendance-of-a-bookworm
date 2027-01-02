@@ -10,13 +10,15 @@ A relationship dataset for [relationship-visualizer](https://github.com/izanmaac
 2. Open [relationship-visualizer](https://relationship-visualizer.izanma-acv.workers.dev/).
 3. Click the work title in the top left, select “Open local dataset.json,” and choose the saved file.
 
+This dataset opens with “Main characters only” by default; use the People selector to show minor characters (app 1.7.0+).
+
 ## Version
 
 | Item | Value |
 |---|---|
-| Data format (`schema_version`) | `1.1` |
-| Compatible app | `1.2.0` and later |
-| Bundled tool (`tools/dataset.mjs`) | `1.2.0` |
+| Data format (`schema_version`) | `1.3` |
+| Compatible app | `1.7.0` and later |
+| Bundled tool (`tools/dataset.mjs`) | `1.7.0` |
 | Check the version | `node tools/dataset.mjs version` |
 
 ## Rights and license
