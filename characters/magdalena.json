@@ -1,0 +1,34 @@
+{
+  "id": "magdalena",
+  "appear_at": "p4",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "マグダレーナ",
+        "en": "Magdalena"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "トラオクヴァールの第三夫人。ヒルデブラントの母。",
+        "en": "Trauerqual's third wife and Hildebrand's mother."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Magdalena",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Magdalena"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "werdekraf", "from": "p5", "kind": "blood", "reveal_at": "p5"}
+  ]
+}

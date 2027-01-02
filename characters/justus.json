@@ -28,6 +28,7 @@
     }
   ],
   "relations": [
-    {"type": "serves", "target": "ferdinand", "from": "p3"}
+    {"type": "serves", "target": "ferdinand", "from": "p3"},
+    {"type": "child_of", "target": "rihyarda", "from": "p3", "kind": "biological", "reveal_at": "p3"}
   ]
 }

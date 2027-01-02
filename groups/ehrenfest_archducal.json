@@ -27,7 +27,8 @@
     {"id": "myne", "from": "p3", "to": "p5", "role": {"ja": "ジルヴェスターの養女", "en": "Sylvester's adopted daughter"}, "primary": true},
     {"id": "ferdinand", "from": "p2", "to": "p3", "role": {"ja": "領主の異母弟", "en": "Archduke's half brother"}},
     {"id": "bonifatius", "from": "p3", "role": {"ja": "先代領主の兄", "en": "Previous archduke's brother"}},
-    {"id": "veronica", "from": "p2", "role": {"ja": "領主の母", "en": "Archduke's mother"}}
+    {"id": "veronica", "from": "p2", "role": {"ja": "領主の母", "en": "Archduke's mother"}},
+    {"id": "adelbert", "from": "p2"}
   ],
   "relations": []
 }

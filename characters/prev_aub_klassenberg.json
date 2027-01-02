@@ -1,0 +1,32 @@
+{
+  "id": "prev_aub_klassenberg",
+  "appear_at": "p4",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "先代アウブ・クラッセンブルク",
+        "en": "Previous Aub Klassenberg"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エグランティーヌの養父。",
+        "en": "Eglantine's adoptive father."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Previous_Aub_Klassenberg",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Previous_Aub_Klassenberg"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

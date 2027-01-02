@@ -30,6 +30,8 @@
   "relations": [
     {"type": "spouse", "target": "elvira", "from": "p2"},
     {"type": "serves", "target": "sylvester", "from": "p2"},
-    {"type": "child_of", "target": "bonifatius", "from": "p3", "kind": "biological"}
+    {"type": "child_of", "target": "bonifatius", "from": "p3", "kind": "biological"},
+    {"type": "spouse", "target": "rozemary", "from": "p3", "reveal_at": "p3"},
+    {"type": "spouse", "target": "trudeliede", "from": "p3", "reveal_at": "p3"}
   ]
 }

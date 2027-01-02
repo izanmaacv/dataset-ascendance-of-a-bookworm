@@ -28,7 +28,8 @@
     }
   ],
   "relations": [
-    {"type": "sibling", "target": "hannelore", "from": "p4", "kind": "blood"},
-    {"type": "hostile", "target": "myne", "from": "p4", "to": "p5", "label": {"ja": "ディッターの対戦相手", "en": "Ditter rivals"}}
+    {"type": "hostile", "target": "myne", "from": "p4", "to": "p5", "label": {"ja": "ディッターの対戦相手", "en": "Ditter rivals"}},
+    {"type": "child_of", "target": "werdekraf", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "child_of", "target": "sieglinde", "from": "p4", "kind": "biological", "reveal_at": "p4"}
   ]
 }

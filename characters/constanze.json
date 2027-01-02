@@ -1,0 +1,35 @@
+{
+  "id": "constanze",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "コンスタンツェ",
+        "en": "Constanze"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーデルベルトとヴェローニカの娘。フレンベルトゥーグへ嫁いだ。",
+        "en": "Daughter of Adelbert and Veronica who married into Frenbeltag."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Constanze",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Constanze"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "adelbert", "from": "p5", "kind": "biological", "reveal_at": "p5"},
+    {"type": "child_of", "target": "veronica", "from": "p5", "kind": "biological", "reveal_at": "p5"}
+  ]
+}

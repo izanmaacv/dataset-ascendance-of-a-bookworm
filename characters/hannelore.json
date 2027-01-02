@@ -27,5 +27,8 @@
       ]
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "child_of", "target": "werdekraf", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "child_of", "target": "sieglinde", "from": "p4", "kind": "biological", "reveal_at": "p4"}
+  ]
 }

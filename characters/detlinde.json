@@ -35,6 +35,7 @@
     }
   ],
   "relations": [
-    {"type": "child_of", "target": "georgine", "from": "p4", "kind": "biological"}
+    {"type": "child_of", "target": "georgine", "from": "p4", "kind": "biological"},
+    {"type": "child_of", "target": "gieselfried", "from": "p4", "kind": "biological", "reveal_at": "p4"}
   ]
 }

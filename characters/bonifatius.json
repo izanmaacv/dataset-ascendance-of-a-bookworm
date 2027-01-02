@@ -27,5 +27,7 @@
       ]
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "sibling", "target": "adelbert", "from": "p3", "kind": "blood", "reveal_at": "p3"}
+  ]
 }
