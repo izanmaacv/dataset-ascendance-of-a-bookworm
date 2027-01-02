@@ -25,6 +25,10 @@
           }
         }
       ]
+    },
+    {
+      "from": "p3",
+      "importance": "minor"
     }
   ],
   "relations": [

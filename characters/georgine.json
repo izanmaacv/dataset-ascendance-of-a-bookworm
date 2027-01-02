@@ -40,6 +40,10 @@
         "ja": "エーレンフェストの礎を狙って侵攻し、ジルヴェスターに討たれる。",
         "en": "She invades Ehrenfest to seize its foundation and is killed by Sylvester."
       }
+    },
+    {
+      "from": "p5_2",
+      "importance": "minor"
     }
   ],
   "relations": [
