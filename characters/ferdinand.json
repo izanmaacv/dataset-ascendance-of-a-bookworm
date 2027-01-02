@@ -69,6 +69,8 @@
   "relations": [
     {"type": "engaged", "target": "detlinde", "from": "p4", "to": "p4"},
     {"type": "hostile", "target": "detlinde", "from": "p5"},
+    {"type": "sibling", "target": "sylvester", "from": "p2", "kind": "half", "reveal_at": "p2"},
+    {"type": "sibling", "target": "georgine", "from": "p2", "kind": "half", "reveal_at": "p2"},
     {"type": "child_of", "target": "adelbert", "from": "p2", "kind": "biological", "reveal_at": "p2"},
     {"type": "child_of", "target": "veronica", "from": "p2", "kind": "step", "reveal_at": "p2"},
     {"type": "child_of", "target": "seradina", "from": "p5", "kind": "biological", "reveal_at": "p5"},
