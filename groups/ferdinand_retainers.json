@@ -21,7 +21,8 @@
   "members": [
     {"id": "eckhart", "from": "p3", "primary": true},
     {"id": "justus", "from": "p3", "primary": true},
-    {"id": "sergius", "from": "p4", "primary": true}
+    {"id": "sergius", "from": "p4", "primary": true},
+    {"id": "raimund", "from": "p5", "primary": true}
   ],
   "relations": []
 }
