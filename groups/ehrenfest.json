@@ -45,7 +45,7 @@
     {"id": "frietack", "from": "p3"},
     {"id": "giebe_leisegang", "from": "p4"},
     {"id": "gil", "from": "p2"},
-    {"id": "grausam", "from": "p5"},
+    {"id": "grausam", "from": "p5", "to": "p5"},
     {"id": "gretia", "from": "p5", "to": "p5"},
     {"id": "gunther", "from": "p1", "to": "p5"},
     {"id": "gustav", "from": "p1"},

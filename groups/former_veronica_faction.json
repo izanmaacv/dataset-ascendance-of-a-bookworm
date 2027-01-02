@@ -15,15 +15,27 @@
         "ja": "失脚したヴェローニカを支持していた貴族とその家々。",
         "en": "Nobles and houses formerly aligned with Veronica."
       }
+    },
+    {
+      "from": "p5_2",
+      "status": "dissolved",
+      "summary": {
+        "ja": "第五部の粛清後、派閥は解体されている。",
+        "en": "The faction has been dissolved after the Part 5 purge."
+      }
     }
   ],
   "belongs_to": [
-    {"id": "ehrenfest", "from": "p3"}
+    {"id": "ehrenfest", "from": "p3", "to": "p5"}
   ],
   "members": [
-    {"id": "veronica", "from": "p3", "role": {"ja": "失脚した中心人物", "en": "Deposed figurehead"}},
+    {"id": "veronica", "from": "p3", "to": "p5", "role": {"ja": "失脚した中心人物", "en": "Deposed figurehead"}},
     {"id": "roderick", "from": "p4", "to": "p4"},
     {"id": "grausam", "from": "p5", "to": "p5"}
   ],
-  "relations": []
+  "relations": [
+    {"type": "hostile", "target": "florencia_faction", "from": "p3", "to": "p5"},
+    {"type": "hostile", "target": "leisegang_faction", "from": "p3", "to": "p5"},
+    {"type": "hostile", "target": "rozemyne_faction", "from": "p5", "to": "p5"}
+  ]
 }

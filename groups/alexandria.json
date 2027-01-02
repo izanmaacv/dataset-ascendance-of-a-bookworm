@@ -21,6 +21,7 @@
   "members": [
     {"id": "myne", "from": "p5_2", "role": {"ja": "領主", "en": "Archduchess"}},
     {"id": "ferdinand", "from": "p5_2", "role": {"ja": "領主の婚約者・神官長", "en": "Archduchess's fiancé and High Priest"}, "primary": true},
+    {"id": "raimund", "from": "p5_2"},
     {"id": "letizia", "from": "p5_2", "role": {"ja": "領主候補生", "en": "Archduke candidate"}},
     {"id": "hartmut", "from": "p5_2", "role": {"ja": "文官", "en": "Scholar"}},
     {"id": "gunther", "from": "p5_2"},
@@ -52,5 +53,8 @@
     {"id": "strahl", "from": "p5_2"},
     {"id": "fairseele", "from": "p5_2"}
   ],
-  "relations": []
+  "relations": [
+    {"type": "ally", "target": "ehrenfest", "from": "p5_2"},
+    {"type": "ally", "target": "dunkelfelger", "from": "p5_2"}
+  ]
 }
