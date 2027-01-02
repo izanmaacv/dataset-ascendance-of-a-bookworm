@@ -37,6 +37,10 @@
         "ja": "マインの誘拐に加担して捕らえられ、処刑される。",
         "en": "He is arrested and executed for his role in the attempt to abduct Myne."
       }
+    },
+    {
+      "from": "p3",
+      "importance": "minor"
     }
   ],
   "relations": [
