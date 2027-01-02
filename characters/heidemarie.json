@@ -1,0 +1,32 @@
+{
+  "id": "heidemarie",
+  "appear_at": "p3",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ハイデマリー",
+        "en": "Heidemarie"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "エックハルトの妻。",
+        "en": "Eckhart's wife."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Heidemarie",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Heidemarie"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

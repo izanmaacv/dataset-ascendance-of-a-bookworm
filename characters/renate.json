@@ -1,0 +1,35 @@
+{
+  "id": "renate",
+  "appear_at": "p2",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p2",
+      "name": {
+        "ja": "レナーテ",
+        "en": "Renate"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "オットーとコリンナの娘。",
+        "en": "Daughter of Otto and Corinna."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Renate",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Renate"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "otto", "from": "p2", "kind": "biological", "reveal_at": "p2"},
+    {"type": "child_of", "target": "corinna", "from": "p2", "kind": "biological", "reveal_at": "p2"}
+  ]
+}

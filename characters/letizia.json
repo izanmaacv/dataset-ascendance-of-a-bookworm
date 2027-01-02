@@ -36,6 +36,7 @@
   ],
   "relations": [
     {"type": "disciple_of", "target": "ferdinand", "from": "p5", "label": {"ja": "領主候補生の指導", "en": "Archduke candidate training"}},
-    {"type": "engaged", "target": "hildebrand", "from": "p4", "label": {"ja": "婚約の取り決め", "en": "Arranged betrothal"}}
+    {"type": "engaged", "target": "hildebrand", "from": "p4", "label": {"ja": "婚約の取り決め", "en": "Arranged betrothal"}},
+    {"type": "child_of", "target": "gieselfried", "from": "p4", "kind": "adoptive", "reveal_at": "p4"}
   ]
 }

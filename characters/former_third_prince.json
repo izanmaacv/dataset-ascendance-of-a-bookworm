@@ -1,0 +1,34 @@
+{
+  "id": "former_third_prince",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "先代の第三王子",
+        "en": "Former Third Prince"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "エグランティーヌの実父で、トラオクヴァールの兄。",
+        "en": "Eglantine's biological father and Trauerqual's brother."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+          "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Family_Tree",
+          "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Family_Tree"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "trauerqual", "from": "p4", "kind": "blood", "reveal_at": "p4"}
+  ]
+}

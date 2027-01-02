@@ -34,5 +34,8 @@
       }
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "child_of", "target": "former_third_prince", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "child_of", "target": "prev_aub_klassenberg", "from": "p4", "kind": "adoptive", "reveal_at": "p4"}
+  ]
 }

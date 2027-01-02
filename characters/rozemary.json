@@ -1,0 +1,32 @@
+{
+  "id": "rozemary",
+  "appear_at": "p3",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p3",
+      "name": {
+        "ja": "ローゼマリー",
+        "en": "Rozemary"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "カルステッドの第二夫人。マインの表向きの実母とされた。",
+        "en": "Karstedt's second wife, presented as Myne's biological mother."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Rozemary",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Rozemary"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

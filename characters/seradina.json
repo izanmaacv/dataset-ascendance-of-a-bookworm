@@ -1,0 +1,34 @@
+{
+  "id": "seradina",
+  "appear_at": "p5",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "セラディーナ",
+        "en": "Seradina"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "フェルディナンドの実母で、ジェルヴァージオの姉。",
+        "en": "Ferdinand's biological mother and Gervasio's sister."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Seradina",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Seradina"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "gervasio", "from": "p5", "kind": "blood", "reveal_at": "p5"}
+  ]
+}

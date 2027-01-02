@@ -1,0 +1,35 @@
+{
+  "id": "zasha",
+  "appear_at": "p1",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ザシャ",
+        "en": "Zasha"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの平民。大工見習いとして働く。",
+        "en": "A commoner of Ehrenfest, working as a carpenter's apprentice."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Zasha",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Zasha"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "deid", "from": "p1", "kind": "biological", "reveal_at": "p1"},
+    {"type": "child_of", "target": "karla", "from": "p1", "kind": "biological", "reveal_at": "p1"}
+  ]
+}

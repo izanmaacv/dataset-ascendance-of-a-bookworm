@@ -1,0 +1,36 @@
+{
+  "id": "gieselfried",
+  "appear_at": "p4",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "ギーゼルフリート",
+        "en": "Gieselfried (Aub Ahrensbach)"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "アーレンスバッハの領主。ゲオルギーネの夫。",
+        "en": "The Aub of Ahrensbach and Georgine's husband."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gieselfried",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gieselfried"
+          }
+        }
+      ]
+    },
+    {
+      "from": "p5",
+      "status": "dead"
+    }
+  ],
+  "relations": []
+}

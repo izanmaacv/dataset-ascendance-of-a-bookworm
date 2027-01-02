@@ -1,0 +1,35 @@
+{
+  "id": "sieg",
+  "appear_at": "p1",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p1",
+      "name": {
+        "ja": "ジーク",
+        "en": "Sieg"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "エーレンフェストの平民。大工見習いとして働く。",
+        "en": "A commoner of Ehrenfest and an apprentice carpenter."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sieg",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Sieg"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "deid", "from": "p1", "kind": "biological", "reveal_at": "p1"},
+    {"type": "child_of", "target": "karla", "from": "p1", "kind": "biological", "reveal_at": "p1"}
+  ]
+}

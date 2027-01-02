@@ -30,6 +30,7 @@
   "relations": [
     {"type": "child_of", "target": "veronica", "from": "p2", "kind": "biological"},
     {"type": "spouse", "target": "florencia", "from": "p3"},
-    {"type": "engaged", "target": "brunhilde", "from": "p5"}
+    {"type": "engaged", "target": "brunhilde", "from": "p5"},
+    {"type": "child_of", "target": "adelbert", "from": "p2", "kind": "biological", "reveal_at": "p2"}
   ]
 }

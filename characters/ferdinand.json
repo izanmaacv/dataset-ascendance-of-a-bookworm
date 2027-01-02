@@ -67,8 +67,11 @@
     }
   ],
   "relations": [
-    {"type": "sibling", "target": "sylvester", "from": "p2", "kind": "half", "reveal_at": "p2"},
     {"type": "engaged", "target": "detlinde", "from": "p4", "to": "p4"},
-    {"type": "hostile", "target": "detlinde", "from": "p5"}
+    {"type": "hostile", "target": "detlinde", "from": "p5"},
+    {"type": "child_of", "target": "adelbert", "from": "p2", "kind": "biological", "reveal_at": "p2"},
+    {"type": "child_of", "target": "veronica", "from": "p2", "kind": "step", "reveal_at": "p2"},
+    {"type": "child_of", "target": "seradina", "from": "p5", "kind": "biological", "reveal_at": "p5"},
+    {"type": "child_of", "target": "irmhilde", "from": "p5", "kind": "foster", "label": {"ja": "育ての親", "en": "Caregiver"}, "reveal_at": "p5"}
   ]
 }

@@ -48,6 +48,8 @@
   ],
   "relations": [
     {"type": "child_of", "target": "veronica", "from": "p3", "kind": "biological"},
-    {"type": "hostile", "target": "sylvester", "from": "p5"}
+    {"type": "hostile", "target": "sylvester", "from": "p5"},
+    {"type": "child_of", "target": "adelbert", "from": "p2", "kind": "biological", "reveal_at": "p2"},
+    {"type": "spouse", "target": "gieselfried", "from": "p4", "reveal_at": "p4"}
   ]
 }

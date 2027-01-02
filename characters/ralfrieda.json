@@ -1,0 +1,32 @@
+{
+  "id": "ralfrieda",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ラルフリーダ",
+        "en": "Ralfrieda"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "トラオクヴァールの第一夫人。シギスヴァルトとアナスタージウスの母。",
+        "en": "Trauerqual's first wife and mother of Sigiswald and Anastasius."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Ralfrieda",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Ralfrieda"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

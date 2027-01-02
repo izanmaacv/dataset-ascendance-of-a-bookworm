@@ -29,6 +29,8 @@
     }
   ],
   "relations": [
-    {"type": "serves", "target": "myne", "from": "p4", "to": "p4"}
+    {"type": "serves", "target": "myne", "from": "p4", "to": "p4"},
+    {"type": "child_of", "target": "claudio", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "child_of", "target": "gudrun", "from": "p4", "kind": "biological", "reveal_at": "p4"}
   ]
 }

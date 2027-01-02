@@ -30,6 +30,7 @@
   "relations": [
     {"type": "child_of", "target": "karstedt", "from": "p2", "kind": "biological"},
     {"type": "child_of", "target": "elvira", "from": "p2", "kind": "biological"},
-    {"type": "serves", "target": "ferdinand", "from": "p2"}
+    {"type": "serves", "target": "ferdinand", "from": "p2"},
+    {"type": "spouse", "target": "heidemarie", "from": "p3", "reveal_at": "p3"}
   ]
 }

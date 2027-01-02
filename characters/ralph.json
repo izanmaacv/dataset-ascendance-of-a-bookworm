@@ -29,6 +29,7 @@
     }
   ],
   "relations": [
-    {"type": "sibling", "target": "lutz", "from": "p1"}
+    {"type": "child_of", "target": "deid", "from": "p1", "kind": "biological", "reveal_at": "p1"},
+    {"type": "child_of", "target": "karla", "from": "p1", "kind": "biological", "reveal_at": "p1"}
   ]
 }
