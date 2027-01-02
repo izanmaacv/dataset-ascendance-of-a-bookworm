@@ -15,9 +15,19 @@
         "ja": "アーレンスバッハ領内の防衛を担う騎士団。",
         "en": "The order of knights defending Ahrensbach."
       }
+    },
+    {
+      "from": "p5_2",
+      "status": "dissolved",
+      "summary": {
+        "ja": "アーレンスバッハの再編に伴い解体される。",
+        "en": "The order is dissolved when Ahrensbach is reorganized."
+      }
     }
   ],
-  "belongs_to": [],
+  "belongs_to": [
+    {"id": "ahrensbach", "from": "p5", "to": "p5"}
+  ],
   "members": [
     {"id": "strahl", "from": "p5", "to": "p5", "role": {"ja": "団長", "en": "Commander"}}
   ],

@@ -26,7 +26,7 @@
     {"id": "eglantine", "from": "p5", "primary": true},
     {"id": "trauerqual", "from": "p4", "to": "p5"},
     {"id": "raublut", "from": "p5", "to": "p5"},
-    {"id": "hortensia", "from": "p5", "primary": true},
+    {"id": "hortensia", "from": "p5", "to": "p5", "primary": true},
     {"id": "adolphine", "from": "p5", "to": "p5"}
   ],
   "relations": []

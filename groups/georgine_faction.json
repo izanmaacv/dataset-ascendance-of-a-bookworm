@@ -1,0 +1,40 @@
+{
+  "id": "georgine_faction",
+  "category": "faction",
+  "appear_at": "p5",
+  "color": "#be185d",
+  "states": [
+    {
+      "from": "p5",
+      "status": "active",
+      "name": {
+        "ja": "ゲオルギーネ派",
+        "en": "Georgine faction"
+      },
+      "summary": {
+        "ja": "ゲオルギーネを中心とするアーレンスバッハの派閥。ディートリンデらが加わる。",
+        "en": "An Ahrensbach faction centered on Georgine, with Detlinde and Alstede among its members."
+      }
+    },
+    {
+      "from": "p5_2",
+      "status": "dissolved",
+      "summary": {
+        "ja": "アーレンスバッハの再編に伴い解体される。",
+        "en": "The faction is dissolved when Ahrensbach is reorganized."
+      }
+    }
+  ],
+  "belongs_to": [
+    {"id": "ahrensbach", "from": "p5", "to": "p5"}
+  ],
+  "members": [
+    {"id": "georgine", "from": "p5", "to": "p5"},
+    {"id": "detlinde", "from": "p5", "to": "p5"},
+    {"id": "alstede", "from": "p5", "to": "p5"},
+    {"id": "grausam", "from": "p5", "to": "p5", "primary": true}
+  ],
+  "relations": [
+    {"type": "ally", "target": "lanzenave", "from": "p5", "to": "p5"}
+  ]
+}

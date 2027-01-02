@@ -23,6 +23,7 @@
     {"id": "gervasio", "from": "p5", "to": "p5"}
   ],
   "relations": [
-    {"type": "hostile", "target": "ehrenfest", "from": "p5", "to": "p5"}
+    {"type": "hostile", "target": "ehrenfest", "from": "p5", "to": "p5"},
+    {"type": "hostile", "target": "sovereignty", "from": "p5", "to": "p5"}
   ]
 }

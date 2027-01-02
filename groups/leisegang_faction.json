@@ -26,5 +26,7 @@
     {"id": "elvira", "from": "p3", "primary": true},
     {"id": "leonore", "from": "p5", "to": "p5"}
   ],
-  "relations": []
+  "relations": [
+    {"type": "ally", "target": "rozemyne_faction", "from": "p5", "to": "p5"}
+  ]
 }
