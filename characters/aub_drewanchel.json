@@ -1,0 +1,32 @@
+{
+  "id": "aub_drewanchel",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "アウブ・ドレヴァンヒェル",
+        "en": "Aub Drewanchel"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ドレヴァンヒェルの領主。アドルフィーネとオルトヴィーンの父。",
+        "en": "The Aub of Drewanchel and father of Adolphine and Ortwin."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Aub_Drewanchel",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Aub_Drewanchel"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": []
+}

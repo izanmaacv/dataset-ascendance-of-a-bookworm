@@ -1,0 +1,35 @@
+{
+  "id": "siegrecht",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ジークレヒト",
+        "en": "Siegrecht"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ランプレヒトとアウレーリアの第一子。",
+        "en": "The first child of Lamprecht and Aurelia."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Siegrecht",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Siegrecht"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "lamprecht", "from": "p5", "kind": "biological", "reveal_at": "p5"},
+    {"type": "child_of", "target": "aurelia", "from": "p5", "kind": "biological", "reveal_at": "p5"}
+  ]
+}

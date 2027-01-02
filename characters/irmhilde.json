@@ -1,0 +1,35 @@
+{
+  "id": "irmhilde",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "イルムヒルデ",
+        "en": "Irmhilde"
+      },
+      "status": "dead",
+      "summary": {
+        "ja": "先代アウブの第二夫人の娘。フェルディナンドを短期間保護した。",
+        "en": "Daughter of the previous Aub's second wife; she briefly cared for Ferdinand."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Irmhilde",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Irmhilde"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "sibling", "target": "adelbert", "from": "p5", "kind": "half", "reveal_at": "p5"},
+    {"type": "sibling", "target": "bonifatius", "from": "p5", "kind": "half", "reveal_at": "p5"}
+  ]
+}

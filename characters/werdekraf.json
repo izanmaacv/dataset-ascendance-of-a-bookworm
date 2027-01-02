@@ -1,0 +1,42 @@
+{
+  "id": "werdekraf",
+  "appear_at": "p4",
+  "importance": "main",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "アウブ・ダンケルフェルガー",
+        "en": "Aub Dunkelfelger (Werdekraf)"
+      },
+      "aliases": {
+        "ja": [
+          "ヴェルデクラフ"
+        ],
+        "en": [
+          "Werdekraf"
+        ]
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ダンケルフェルガーの領主。ハンネローレとレティラウトの父。",
+        "en": "The Aub of Dunkelfelger and father of Hannelore and Lestilaut."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Werdekraf",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Werdekraf"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "sieglinde", "from": "p4", "reveal_at": "p4"}
+  ]
+}

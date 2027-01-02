@@ -1,0 +1,35 @@
+{
+  "id": "claudio",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "クラウディオ",
+        "en": "Claudio"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ボニファティウスの息子。グードルーンの夫でトラウゴットの父。",
+        "en": "Bonifatius's son, Gudrun's husband, and Traugott's father."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Claudio",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Claudio"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "bonifatius", "from": "p4", "kind": "biological", "reveal_at": "p4"},
+    {"type": "spouse", "target": "gudrun", "from": "p4", "reveal_at": "p4"}
+  ]
+}

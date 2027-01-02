@@ -1,0 +1,34 @@
+{
+  "id": "blasius",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "ブラージウス",
+        "en": "Blasius"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ギーゼルフリートと第二夫人の息子。アルステーデの夫。",
+        "en": "Son of Gieselfried and his second wife; Alstede's husband."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Blasius",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Blasius"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "gieselfried", "from": "p5", "kind": "biological", "reveal_at": "p5"}
+  ]
+}

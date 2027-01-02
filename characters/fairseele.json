@@ -36,6 +36,7 @@
     }
   ],
   "relations": [
-    {"type": "serves", "target": "letizia", "from": "p5"}
+    {"type": "serves", "target": "letizia", "from": "p5"},
+    {"type": "child_of", "target": "strahl", "from": "p5", "kind": "biological", "reveal_at": "p5"}
   ]
 }

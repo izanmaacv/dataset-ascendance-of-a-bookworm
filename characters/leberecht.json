@@ -1,0 +1,34 @@
+{
+  "id": "leberecht",
+  "appear_at": "p5",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p5",
+      "name": {
+        "ja": "レーベレヒト",
+        "en": "Leberecht"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "ハルトムートとオティーリエの息子。",
+        "en": "Son of Hartmut and Ottilie."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Leberecht",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Leberecht"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "spouse", "target": "ottilie", "from": "p5", "reveal_at": "p5"}
+  ]
+}

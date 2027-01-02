@@ -88,6 +88,7 @@
     {"type": "engaged", "target": "wilfried", "from": "p4", "to": "p4"},
     {"type": "engaged", "target": "ferdinand", "from": "p5_2", "reveal_at": "p5_2"},
     {"type": "friend", "target": "hannelore", "from": "p4"},
-    {"type": "ally", "target": "eglantine", "from": "p5_2"}
+    {"type": "ally", "target": "eglantine", "from": "p5_2"},
+    {"type": "child_of", "target": "rozemary", "from": "p3", "kind": "foster", "label": {"ja": "表向きの実母", "en": "Mother in the cover story"}, "reveal_at": "p3"}
   ]
 }

@@ -1,0 +1,34 @@
+{
+  "id": "gudrun",
+  "appear_at": "p4",
+  "importance": "minor",
+  "states": [
+    {
+      "from": "p4",
+      "name": {
+        "ja": "グードルーン",
+        "en": "Gudrun"
+      },
+      "status": "alive",
+      "summary": {
+        "ja": "リヒャルダの娘で、クラウディオの妻。トラウゴットの母。",
+        "en": "Rihyarda's daughter, Claudio's wife, and Traugott's mother."
+      },
+      "external_links": [
+        {
+          "label": {
+            "ja": "ファンWiki（全編のネタバレあり）",
+            "en": "Fan wiki (spoilers for all parts)"
+          },
+          "url": {
+            "ja": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gudrun",
+            "en": "https://ascendance-of-a-bookworm.fandom.com/wiki/Gudrun"
+          }
+        }
+      ]
+    }
+  ],
+  "relations": [
+    {"type": "child_of", "target": "rihyarda", "from": "p4", "kind": "biological", "reveal_at": "p4"}
+  ]
+}

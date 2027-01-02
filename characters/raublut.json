@@ -27,5 +27,7 @@
       ]
     }
   ],
-  "relations": []
+  "relations": [
+    {"type": "spouse", "target": "hortensia", "from": "p5", "reveal_at": "p5"}
+  ]
 }
