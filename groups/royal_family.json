@@ -26,8 +26,8 @@
     {"id": "eglantine", "from": "p5", "to": "p5"},
     {"id": "adolphine", "from": "p5", "to": "p5"},
     {"id": "eglantine", "from": "p5_2", "role": {"ja": "ツェント", "en": "Zent"}},
-    {"id": "magdalena", "from": "p4"},
-    {"id": "ralfrieda", "from": "p5"}
+    {"id": "magdalena", "from": "p4", "to": "p5"},
+    {"id": "ralfrieda", "from": "p5", "to": "p5"}
   ],
   "relations": []
 }
